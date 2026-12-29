@@ -1,0 +1,14 @@
+{
+  "versao": "0.9-beta",
+  "build": "0.9.0-beta.1",
+  "arquivos": {
+    "x86_64": {
+      "bytes": 39956744,
+      "sha256": "4769aa68c225549d6d999acd09e932c97f988ef31ab52acd917cf9f03e945d1b"
+    },
+    "aarch64": {
+      "bytes": 35280752,
+      "sha256": "9ec9f242846f18f64dd1beaf6b0943e3f8f2e160a06a2987290cde4abc5461a4"
+    }
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "_leia": [
+    "Textos das ativações e de outros comandos: antis, listas, avisos, pix, verso do dia e tradutor.",
+    "Mude à vontade: o bot relê este arquivo sozinho quando ele é salvo.",
+    "#nome# é um placeholder: o bot troca pelo valor na hora. Os de cada texto são os que já estão nele.",
+    "Em qualquer texto valem os emojis da seção \"emojis\" (#emoji_gold#...), as marcas da seção \"marcas\" (#marca_sim#...) e o #ler_mais#.",
+    "Texto de várias linhas é uma lista, uma linha por item. *negrito* e _itálico_ são os do WhatsApp.",
+    "Apagou um texto? Vale o padrão, e o bot põe ele de volta no arquivo."
+  ],
+  "marcas": {
+    "sim": "〔✔️〕",
+    "nao": "〔❌️〕",
+    "barrado": "〔🚫〕",
+    "ligado": "𝐋𝐈𝐆𝐀𝐃𝐎",
+    "desligado": "𝐃𝐄𝐒𝐋𝐈𝐆𝐀𝐃𝐎"
+  },
+  "punicoes": {
+    "apaga_e_bane": "apaga e bane",
+    "so_apaga": "só apaga",
+    "so_bane": "só bane",
+    "nenhuma": "nenhuma",
+    "apagar": "𝐀𝐏𝐀𝐆𝐀𝐑",
+    "banir": "𝐁𝐀𝐍𝐈𝐑"
+  },
+  "ativacoes": {
+    "mudou": "#marca#- #nome# #estado#",
+    "mudou_com_punicao": "#marca#- #nome# #estado# · #punicao#",
+    "punicao_mudou": "#marca#- #nome#: #punicao# #estado#",
+    "sem_adicional": "#marca_barrado#- #nome#: não tem esse adicional",
+    "ligue_antes": "#marca_barrado#- #nome#: ligue o #modo# antes",
+    "so_gestor": "#marca_barrado#- #nome#: só o dono do bot ou quem criou o grupo muda",
+    "bot_sem_adm": "#marca_barrado#- #nome#: o bot precisa ser adm pra ligar",
+    "sem_punicao": "#marca_barrado#- #nome#: só liga e desliga, não tem punição pra escolher",
+    "nao_achei": "〔❓〕- Não achei \"#pedido#\". Use #prefixo##cmd# e escolha a ativação pelo número."
+  },
+  "painel": {
+    "topo": "╭─⊱「 ⚙️ 𝐀𝐓𝐈𝐕𝐀𝐂̧𝐎̃𝐄𝐒 」⊰─╮",
+    "topo_da_ativacao": "╭─⊱「 #emoji# #nome# 」⊰─╮",
+    "resumo": "┃ #grupo# · #ligadas#/#total# 𝐎𝐍 · ⏱️ #segundos#s#sem_adm#",
+    "resumo_da_ativacao": "┃ #grupo# · ⏱️ #segundos#s#sem_adm#",
+    "sem_adm": " · ⚠️ 𝐁𝐎𝐓 𝐒𝐄𝐌 𝐀𝐃𝐌",
+    "dica": "┃ 💡 Digite o NÚMERO da opção",
+    "linha": "┃ #linha#",
+    "borda": "┃",
+    "secao": [
+      "┃",
+      "┃ ═══ #titulo# ═══"
+    ],
+    "ativacao": "┃ #numero# - #marca# #emoji# #nome#",
+    "opcao": "┃ #numero# - #marca# #nome#",
+    "fechar": [
+      "┃",
+      "┃ 0 - ✖️ 𝐅𝐄𝐂𝐇𝐀𝐑 𝐌𝐄𝐍𝐔"
+    ],
+    "retornar": [
+      "┃",
+      "┃ 0 - ↩️ 𝐑𝐄𝐓𝐎𝐑𝐍𝐀𝐑"
+    ],
+    "base": [
+      "┃",
+      "╰─┬─⊱「 💬 Digite um número 」⊰─┬─╯"
+    ],
+    "situacao": "#marca#- #estado#",
+    "situacao_do_anti": [
+      "#marca#- #estado# · #punicao#",
+      "O anti fica ligado enquanto tiver uma punição ligada."
+    ],
+    "escolha_punicao": "escolha uma punição pra ligar",
+    "situacao_do_verso": [
+      "#marca#- #estado# · #turno#",
+      "O verso fica ligado enquanto tiver um turno ligado."
+    ],
+    "escolha_verso": "escolha um turno pra ligar",
+    "x9_sem_aviso": "💡 Nenhum aviso ligado ainda: escolha os que quer.",
+    "expirado": "⏱️ 𝐌𝐄𝐍𝐔 𝐄𝐗𝐏𝐈𝐑𝐀𝐃𝐎 · #grupo# · use #prefixo#ativacoes",
+    "fechado": "✖️ 𝐌𝐄𝐍𝐔 𝐅𝐄𝐂𝐇𝐀𝐃𝐎 · #grupo# · use #prefixo#ativacoes",
+    "grupo_sem_nome": "𝐆𝐑𝐔𝐏𝐎"
+  },
+  "antis": {
+    "aviso": "#emoji# #usuario#, aqui não pode #proibido#."
+  },
+  "antipalavrao": {
+    "estado": "#emoji# #nome# · #marca# #estado#",
+    "punicao": "Punição: #punicao#",
+    "total": "Palavras na lista: #total#",
+    "lista_vazia": "⚠️ A lista está vazia: adicione com #prefixo#palavrao add <palavra>",
+    "opcoes": [
+      "#prefixo#antipalavrao apagar — liga: só apaga a mensagem",
+      "#prefixo#antipalavrao banir — liga: apaga e bane quem mandou",
+      "#prefixo#antipalavrao off — desliga",
+      "#prefixo#palavrao add <palavra> · #prefixo#palavrao rm <palavra> — a lista de palavras"
+    ],
+    "nao_entendi": "Não entendi \"#pedido#\".",
+    "bot_sem_adm": [
+      "#emoji# #nome#",
+      "Preciso ser adm pra apagar mensagem e remover gente: me dê adm antes de ligar."
+    ]
+  },
+  "palavrao": {
+    "titulo": "🤬 𝐏𝐀𝐋𝐀𝐕𝐑𝐎̃𝐄𝐒",
+    "uso": "Uso: #prefixo#palavrao add <palavra> · #prefixo#palavrao rm <palavra> · #prefixo#palavrao (mostra a lista)",
+    "situacao_ligado": "#marca_sim# #marca_ligado# · #punicao#",
+    "situacao_desligado": "#marca_nao# #marca_desligado#",
+    "total": "📊 Palavras na lista: #total#",
+    "anti_desligado": "⚠️ O Anti Palavrão está #marca_desligado#. Pra ligar: #prefixo#antipalavrao apagar (só apaga) ou #prefixo#antipalavrao banir (apaga e bane)",
+    "diga_add": [
+      "Diga a palavra: #prefixo#palavrao add <palavra>",
+      "Várias de uma vez: separe por vírgula."
+    ],
+    "diga_rm": "Diga a palavra (ou o número dela na lista): #prefixo#palavrao rm <palavra>",
+    "entrou": "#marca_sim#- *#palavra#* entrou na lista",
+    "ja_tinha": "*#palavra#* já estava na lista",
+    "invalida": "#marca_barrado#- \"#palavra#\" não vale: use de 2 a 40 letras ou números",
+    "cheia": "#marca_barrado#- \"#palavra#\": a lista está cheia (#maximo# palavras)",
+    "saiu": "#marca_nao#- *#palavra#* saiu da lista",
+    "nao_esta": "\"#palavra#\" não está na lista",
+    "lista": [
+      "#titulo# · #total#",
+      "Anti Palavrão: #situacao#",
+      "",
+      "#palavras#",
+      "",
+      "#prefixo#palavrao add <palavra> — põe na lista (várias: separe por vírgula)",
+      "#prefixo#palavrao rm <palavra ou número> — tira da lista",
+      "#prefixo#antipalavrao — liga, desliga e escolhe a punição"
+    ],
+    "item": "#numero#. #palavra#",
+    "vazia": "• nenhuma palavra na lista"
+  },
+  "modo": {
+    "esta_ligado": [
+      "*#funcao#* está ligado ✅.",
+      "Use: #prefixo##funcao# on | off"
+    ],
+    "esta_desligado": [
+      "*#funcao#* está desligado ❌.",
+      "Use: #prefixo##funcao# on | off"
+    ],
+    "ligou": "✅ *#funcao#* ligado.",
+    "desligou": "❌ *#funcao#* desligado.",
+    "bot_sem_adm": "⚠️ Eu preciso ser admin pra conseguir apagar os links."
+  },
+  "antiarquivar": {
+    "titulo": "🛡️ 𝐀𝐍𝐓𝐈 𝐀𝐑𝐐𝐔𝐈𝐕𝐀𝐑",
+    "barrado": [
+      "#titulo#",
+      "Só os adms autorizados podem promover, rebaixar ou banir neste grupo."
+    ],
+    "punicao": [
+      "#titulo#",
+      "#autor# #fez# #alvos# sem autorização#desfecho#"
+    ],
+    "promoveu": "promoveu",
+    "rebaixou": "rebaixou",
+    "baniu": "baniu",
+    "perdeu_o_cargo": " e perdeu o cargo de adm.",
+    "bot_sem_adm": ", mas eu não sou adm e não consigo tirar o cargo dele.",
+    "falhou": ", mas não consegui tirar o cargo dele (o WhatsApp não deixou).",
+    "devolvido": "#quem# recebeu o cargo de volta.",
+    "devolvidos": "#quem# receberam o cargo de volta.",
+    "retirado": "#quem# perdeu o cargo que recebeu.",
+    "retirados": "#quem# perderam o cargo que receberam.",
+    "poupado": "#quem# é autorizado e continua adm.",
+    "poupados": "#quem# são autorizados e continuam adms.",
+    "nao_devolvi": "Não consegui devolver o cargo de #quem#.",
+    "nao_tirei": "Não consegui tirar o cargo de #quem#.",
+    "alerta": [
+      "🚨 𝐀𝐍𝐓𝐈 𝐀𝐑𝐐𝐔𝐈𝐕𝐀𝐑 𝐂𝐎𝐌𝐏𝐑𝐎𝐌𝐄𝐓𝐈𝐃𝐎",
+      "#autor# tirou o meu adm. Sem ele eu não consigo mais tirar o cargo de quem promover, rebaixar ou banir sem autorização."
+    ],
+    "alerta_sem_autor": [
+      "🚨 𝐀𝐍𝐓𝐈 𝐀𝐑𝐐𝐔𝐈𝐕𝐀𝐑 𝐂𝐎𝐌𝐏𝐑𝐎𝐌𝐄𝐓𝐈𝐃𝐎",
+      "Tiraram o meu adm. Sem ele eu não consigo mais tirar o cargo de quem promover, rebaixar ou banir sem autorização."
+    ],
+    "alerta_adms": [
+      "Adms: #adms#",
+      "Me devolvam o adm pra proteção voltar."
+    ]
+  },
+  "admg": {
+    "uso": "Uso: #prefixo#admg add @membro · #prefixo#admg rm @membro · #prefixo#admg on · #prefixo#admg off",
+    "so_gestor": [
+      "#titulo#",
+      "Só o dono do bot ou quem criou o grupo mexe nisso."
+    ],
+    "diga_quem": [
+      "Marque a pessoa, responda uma mensagem dela ou digite o número com DDI e DDD.",
+      "Ex.: #prefixo#admg #acao# +55 67 9845-6460"
+    ],
+    "sou_eu": "Eu já posso (sou eu que tiro o cargo dos outros 🙃).",
+    "nao_reconheci": "Não reconheci #alvo# como uma pessoa.",
+    "autorizado": "#marca_sim#- #quem# agora é autorizado",
+    "ja_era": "#quem# já era autorizado",
+    "desautorizado": "#marca_nao#- #quem# não é mais autorizado",
+    "nao_estava": "#quem# não estava entre os autorizados",
+    "ligou": "🟢 Proteção #marca_ligado#.",
+    "desligada": "⚠️ A proteção está #marca_desligado#. Pra ligar: #prefixo#admg on",
+    "desligada_sem_adm": "⚠️ A proteção está #marca_desligado#: me dê adm e use #prefixo#admg on",
+    "bot_sem_adm": [
+      "#titulo#",
+      "Preciso ser adm pra tirar o cargo de alguém: me dê adm antes de ligar."
+    ],
+    "estado": "#titulo# · #marca# #estado#",
+    "regra": "Só os autorizados (#total# na lista, mais o dono do bot e quem criou o grupo) podem promover, rebaixar e banir. Admin que fizer sem autorização perde o cargo.",
+    "lista": [
+      "#titulo# · #marca# #estado#",
+      "Só os autorizados podem promover, rebaixar e banir. Admin que fizer sem autorização perde o cargo.#sem_adm#",
+      "",
+      "*Autorizados*",
+      "#autorizados#",
+      "• o dono do bot e quem criou o grupo (sempre)",
+      "",
+      "#prefixo#admg add @membro · #prefixo#admg rm @membro",
+      "#prefixo#admg on · #prefixo#admg off"
+    ],
+    "sem_adm": [
+      "",
+      "⚠️ Eu não sou adm: não consigo tirar o cargo de ninguém."
+    ],
+    "item": "• #quem#",
+    "ninguem": "• ninguém na lista"
+  },
+  "listanegra": {
+    "titulo": "🚫 𝐋𝐈𝐒𝐓𝐀 𝐍𝐄𝐆𝐑𝐀",
+    "titulo_global": "🚫 𝐋𝐈𝐒𝐓𝐀 𝐍𝐄𝐆𝐑𝐀 𝐆𝐋𝐎𝐁𝐀𝐋",
+    "nome": "lista negra do grupo",
+    "nome_global": "lista negra global",
+    "removido": "🚫 #quem# está na #lista# e foi removido.",
+    "removidos": "🚫 #quem# estão na #lista# e foram removidos.",
+    "uso": [
+      "#prefixo##cmd# @pessoa — põe na lista (vale o número com DDI e DDD, ou responder a mensagem dela)",
+      "#prefixo##cmd# rm @pessoa — tira da lista"
+    ],
+    "nao_achei": [
+      "#titulo#",
+      "Não achei de quem você está falando: marque a pessoa, responda uma mensagem dela ou digite o número com DDI e DDD.",
+      "Ex.: #prefixo##cmd# +55 67 9999-9999",
+      "",
+      "#uso#"
+    ],
+    "so_os_primeiros": "(Peguei só os #limite# primeiros; mande os outros #demais# de novo.)",
+    "um_grupo": "1 grupo",
+    "grupos": "#total# grupos",
+    "cheia": "#marca_barrado#- #quem#: a lista está cheia (#maximo# pessoas)",
+    "entrou": "#marca_sim#- #quem# entrou na lista",
+    "ja_estava": "#quem# já estava na lista",
+    "e_saiu_do_grupo": " e foi removido do grupo",
+    "saiu_do_grupo_agora": " — removido do grupo agora",
+    "removido_de": " · removido de #grupos#",
+    "adm_em": " · é adm em #grupos# (adm eu não removo)",
+    "saiu": "#marca_nao#- #quem# saiu da lista",
+    "nao_estava": "#quem# não estava na lista",
+    "continua_na": " (continua na #lista#)",
+    "sem_whatsapp": "#marca_barrado#- +#numero# não tem WhatsApp (confira o número, com DDI e DDD)",
+    "sou_eu": "Eu não entro na lista negra 🙃",
+    "eh_dono": "#marca_barrado#- #quem# é o meu dono: não entra na lista",
+    "eh_adm": "#marca_barrado#- #quem# é adm do grupo: adm não entra na lista negra",
+    "bot_sem_adm": "⚠️ Eu não sou adm: não consigo remover ninguém.",
+    "nao_removi_todos": "⚠️ Não consegui remover todo mundo agora: tento de novo quando a pessoa mandar mensagem.",
+    "como_tirar": "Pra tirar da lista: #prefixo##cmd# rm @pessoa",
+    "regra": "Quem está na lista é removido ao entrar no grupo ou ao mandar mensagem.",
+    "regra_global": "Vale em todo grupo onde eu sou adm: quem está na lista é removido ao entrar ou ao mandar mensagem.",
+    "lista": [
+      "#titulo# · #total#",
+      "#regra##sem_adm#",
+      "",
+      "#pessoas#",
+      "",
+      "#uso#"
+    ],
+    "regra_da_lista": "Quem está nela é removido ao entrar no grupo ou ao mandar mensagem.",
+    "regra_da_lista_global": "Vale em todo grupo onde eu sou adm: quem está nela é removido ao entrar ou ao mandar mensagem.",
+    "item": "• #quem#",
+    "ninguem": "• ninguém na lista",
+    "e_mais": "… e mais #total#"
+  },
+  "x9": {
+    "aviso": [
+      "🕵️ 𝐌𝐎𝐃𝐎 𝐗𝟗 · #emoji# #titulo#",
+      "#frase#"
+    ],
+    "o_admin": "O admin #autor#",
+    "um_admin": "Um admin",
+    "adicionou": "O membro #autor# acaba de adicionar #quem# ao grupo.",
+    "entrou": "#quem# acabou de entrar no grupo.",
+    "entraram": "#quem# acabaram de entrar no grupo.",
+    "removeu": "#admin# acaba de remover #quem# do grupo.",
+    "saiu": "O membro #quem# acaba de sair do grupo por conta própria.",
+    "promoveu": "#admin# acaba de promover #quem# a administrador do grupo.",
+    "rebaixou": "#admin# acaba de rebaixar #quem#, que não é mais administrador.",
+    "rebaixou_varios": "#admin# acaba de rebaixar #quem#, que não são mais administradores.",
+    "nome": "#admin# acaba de alterar o nome do grupo para: #nome#",
+    "descricao": "#admin# acaba de alterar a descrição do grupo.",
+    "foto": "#admin# acaba de alterar a foto do grupo.",
+    "foto_removida": "#admin# acaba de remover a foto do grupo.",
+    "link": "#admin# acaba de redefinir o link de convite do grupo.",
+    "fechou": "#admin# fechou o grupo, agora somente administradores podem enviar mensagens.",
+    "abriu": "#admin# abriu o grupo, agora todos os membros podem enviar mensagens.",
+    "edicao_restrita": "#admin# restringiu a edição das informações, agora somente administradores podem editar o grupo.",
+    "edicao_livre": "#admin# liberou a edição das informações, agora todos os membros podem editar o grupo.",
+    "adicao_livre": "#admin# liberou a adição de membros, agora qualquer um pode adicionar pessoas ao grupo.",
+    "adicao_restrita": "#admin# restringiu a adição de membros, agora somente administradores podem adicionar pessoas.",
+    "pediu": "#quem# acaba de solicitar entrada no grupo e aguarda a aprovação de um administrador.",
+    "pediram": "#quem# acabam de solicitar entrada no grupo e aguardam a aprovação de um administrador.",
+    "criado": "O grupo#nome# acaba de ser criado.",
+    "criado_por": "O grupo#nome# acaba de ser criado por #autor#.",
+    "tag": "O membro #autor# acaba de editar a tag de membro para: #tag#",
+    "tag_tirada": "O membro #autor# acaba de tirar a tag de membro.",
+    "use_sinal": "〔❓〕- \"#pedido#\": use + ou - na frente",
+    "nao_e_aviso": "〔❓〕- \"#pedido#\" não é um aviso (veja os códigos no x9)",
+    "sem_aviso": "💡 Nenhum aviso ligado ainda. Escolha os que quer: #prefixo#x9 +add +saiu +promo… (os códigos estão em #prefixo#x9)",
+    "situacao": [
+      "🕵️ #modo#",
+      "",
+      "#avisos#",
+      "",
+      "Use: #prefixo#x9 on | off · #prefixo#x9 +add -rem"
+    ],
+    "item": "#marca#- #emoji# #nome# · #codigo#"
+  },
+  "admin": {
+    "marque": "Marque a pessoa, responda uma mensagem dela ou digite o número.",
+    "ban_eu": "Eu não vou me remover 🙃",
+    "ban_dono": "Não posso remover o meu dono.",
+    "ban_falhou": "Não consegui remover (o WhatsApp respondeu #erro#).",
+    "cargo_falhou": "Não deu certo (o WhatsApp respondeu #erro#).",
+    "apagar_responda": "Responda a mensagem que você quer apagar.",
+    "apagar_sem_adm": "⚠️ Eu preciso ser admin pra apagar mensagem de outra pessoa.",
+    "legenda": [
+      "Texto atual:",
+      "#atual#",
+      "",
+      "Pra trocar: #prefixo##cmd# novo texto",
+      "Você pode usar #numerodele#, #nomedogp#, #descricao#, #membros# e #hora#."
+    ],
+    "todos_sem_membros": "Não consegui ler os membros deste grupo agora."
+  },
+  "pix": {
+    "corpo": "💳 Chave pix de #nome#",
+    "sem_chave": [
+      "Você ainda não registrou a sua chave pix neste grupo.",
+      "Registre com #prefixo#rgpix <chave> — vale CPF, CNPJ, telefone com DDD, e-mail ou chave aleatória."
+    ],
+    "diga_a_chave": [
+      "Diga a chave: #prefixo#rgpix <chave>",
+      "Vale CPF, CNPJ, telefone com DDD, e-mail ou chave aleatória."
+    ],
+    "invalida": [
+      "#marca_barrado#- \"#chave#\" não é uma chave pix.",
+      "Vale CPF, CNPJ, telefone com DDD, e-mail ou chave aleatória.",
+      "CPF e CNPJ eu confiro pelos dígitos: veja se não faltou ou trocou algum."
+    ],
+    "registrada": [
+      "#marca_sim#- Chave pix registrada",
+      "Tipo: #tipo#",
+      "Chave: #chave#",
+      "#onde#",
+      "",
+      "#prefixo#pix manda a chave · #prefixo#delpix apaga"
+    ],
+    "vale_no_grupo": "Vale pra você, neste grupo.",
+    "vale_em_tudo": "Vale em todos os grupos deste bot.",
+    "apagada": "#marca_nao#- A sua chave pix deste grupo foi apagada.",
+    "nada_pra_apagar": "Você não tem chave pix registrada neste grupo.",
+    "cpf": "CPF",
+    "cnpj": "CNPJ",
+    "phone": "Telefone",
+    "email": "E-mail",
+    "evp": "Aleatória"
+  },
+  "verso": {
+    "pedido": [
+      "Escolha um versículo que EXISTE na Bíblia, bom pra #momento#.",
+      "Copie o texto dele de uma tradução em português (Almeida ou NVI), sem inventar nem misturar versículos, com o livro, o capítulo e o número certos.",
+      "Hoje é #data#. Estes já foram usados, escolha outro: #usados#.",
+      "Responda SÓ com estas três linhas, em português, sem comentário nenhum:",
+      "TEMA: <o tema do versículo, em até 4 palavras>",
+      "NUMERO: <Livro capítulo:versículo>",
+      "VERSO: <o texto do versículo>"
+    ],
+    "momento_dia": "ler de manhã, começando o dia",
+    "momento_noite": "ler à noite, antes de dormir",
+    "dia": [
+      "🌅 *𝐕𝐄𝐑𝐒𝐎 𝐃𝐎 𝐃𝐈𝐀* · #data#",
+      "",
+      "🏷️ *Tema:* #tema#",
+      "📖 *Número:* #numero#",
+      "",
+      "_#verso#_"
+    ],
+    "noite": [
+      "🌙 *𝐕𝐄𝐑𝐒𝐎 𝐃𝐀 𝐍𝐎𝐈𝐓𝐄* · #data#",
+      "",
+      "🏷️ *Tema:* #tema#",
+      "📖 *Número:* #numero#",
+      "",
+      "_#verso#_"
+    ],
+    "falhou": "⚠️ Não consegui buscar o verso agora. Tente de novo daqui a pouco.",
+    "dia_e_noite": "dia e noite",
+    "so_dia": "só verso do dia",
+    "so_noite": "só verso da noite"
+  },
+  "traduzir": {
+    "uso": [
+      "❌ Use: #prefixo##cmd# [Idioma/País opcional] <texto>",
+      "Ex: #prefixo##cmd# Indonesia Apa kabar",
+      "Ou responda a mensagem que quer traduzir com #prefixo##cmd#"
+    ],
+    "pedido": [
+      "Analise e traduza o texto a seguir. O padrão de destino é o Português do Brasil (PT-BR), a menos que outro país/idioma seja especificado no início da entrada.",
+      "Entrada: \"#entrada#\"",
+      "",
+      "Responda estritamente neste formato:",
+      "`Texto` > \"[texto original]\"",
+      "`Língua/país` > \"[idioma/país]\"",
+      "`Erros`: [erros ortográficos encontrados, ou 'Nenhum']",
+      "`Gírias usadas`: \"[gírias encontradas, ou 'Nenhuma']\"",
+      "",
+      "`Tradução`:",
+      "> [tradução aqui]"
+    ],
+    "resposta": [
+      "ᎢᎡᎪᎠᏌᏃᛁᎡ〔🌐〕",
+      "",
+      "#texto#"
+    ],
+    "falhou": "❌ Não foi possível realizar a tradução."
+  }
+}

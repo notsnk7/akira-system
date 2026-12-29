@@ -1,0 +1,75 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+# shellcheck source=lib/akira_common.sh
+source "${SCRIPT_DIR}/lib/akira_common.sh"
+
+akira_require_runtime_deps
+
+ORIGIN="$(akira_resolve_origin)"
+ARCH="$(akira_detect_arch)"
+RELEASE_FILE="${SCRIPT_DIR}/release.json"
+CRED_FILE="${SCRIPT_DIR}/.akira/credencial.json"
+BIN_FILE="${SCRIPT_DIR}/bin/akira-system"
+PREV_BIN="${SCRIPT_DIR}/bin/akira-system.prev"
+LOCK_FILE="${SCRIPT_DIR}/.akira/akira.lock"
+
+# Modo rollback para o binário anterior
+if [[ "${1:-}" == "--rollback" ]]; then
+  [[ -x "$PREV_BIN" ]] || akira_die "Nenhum binário anterior (bin/akira-system.prev) encontrado para rollback." 78
+  tmp_rb="$(mktemp "${SCRIPT_DIR}/bin/.rollback.XXXXXX")"
+  cp -f "$PREV_BIN" "$tmp_rb"
+  chmod 755 "$tmp_rb"
+  mv -f "$tmp_rb" "$BIN_FILE"
+  akira_log "Rollback concluído com sucesso."
+  "$BIN_FILE" --versao || true
+  exit 0
+fi
+
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+  cat << 'EOF'
+Uso: ./atualizar.sh [--rollback]
+
+Atualiza o binário da Akira usando a credencial atual (.akira/credencial.json),
+sem pedir a chave novamente e preservando config.json, Banco/ e sessões.
+Use --rollback para voltar ao binário anterior se necessário.
+EOF
+  exit 0
+fi
+
+[[ -f "$CRED_FILE" ]] || akira_die ".akira/credencial.json não encontrado. Execute ./setup.sh primeiro." 78
+[[ -f "$RELEASE_FILE" ]] || akira_die "release.json não encontrado na raiz." 78
+
+# Garante que o bot esteja parado antes da troca do binário
+if akira_check_cmd flock && [[ -f "$LOCK_FILE" ]]; then
+  exec 9>"$LOCK_FILE"
+  if ! flock -n 9; then
+    akira_die "Pare o bot antes de executar ./atualizar.sh." 75
+  fi
+fi
+
+akira_log "Verificando disponibilidade do distribuidor (${ORIGIN})..."
+akira_check_readyz "$ORIGIN" || exit 75
+
+MANIFEST_INFO="$(mktemp)"
+chmod 600 "$MANIFEST_INFO"
+trap 'rm -f "$MANIFEST_INFO"' EXIT
+
+akira_log "Validando manifesto contra release.json..."
+akira_verify_manifest "$ORIGIN" "$RELEASE_FILE" "$ARCH" "$MANIFEST_INFO" || exit 78
+
+EXPECTED_SHA="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["sha256"])' "$MANIFEST_INFO")"
+EXPECTED_BYTES="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["bytes"])' "$MANIFEST_INFO")"
+
+akira_log "Baixando atualização (${EXPECTED_BYTES} bytes)..."
+akira_download_binary "$ORIGIN" "$CRED_FILE" "$ARCH" "$EXPECTED_SHA" "$EXPECTED_BYTES" "$BIN_FILE" || exit 1
+
+akira_log "Validando novo binário..."
+"$BIN_FILE" --versao || true
+"$BIN_FILE" --checar || akira_warn "A checagem pós-atualização retornou alerta."
+
+akira_log "Atualização concluída preservando config.json, Banco/ e credenciais."

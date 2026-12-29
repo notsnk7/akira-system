@@ -1,0 +1,2587 @@
+{
+  "_leia": [
+    "Textos do modo gold.",
+    "Mude à vontade: o bot relê este arquivo sozinho quando ele é salvo.",
+    "#nome# é um placeholder: o bot troca pelo valor na hora. Os de cada texto são os que já estão nele.",
+    "Em qualquer texto valem os emojis da seção \"emojis\" (#emoji_gold#...), as marcas da seção \"marcas\" (#marca_sim#...) e o #ler_mais#.",
+    "Texto de várias linhas é uma lista, uma linha por item. *negrito* e _itálico_ são os do WhatsApp.",
+    "Apagou um texto? Vale o padrão, e o bot põe ele de volta no arquivo."
+  ],
+  "emojis": {
+    "gold": "🪙",
+    "bot": "🤍",
+    "ganhou": "🎉",
+    "perdeu": "😢",
+    "roubo": "🥷",
+    "escudo": "🛡️"
+  },
+  "cara_coroa": {
+    "sem_chances": "Você já jogou cara ou coroa #chances# vezes hoje, volte amanhã!",
+    "sem_gold": "Você precisa ter pelo menos #valor# Golds para iniciar um cara ou coroa!",
+    "outro_sem_gold": "#desafiado# não tem Golds suficientes para aceitar o desafio.",
+    "ocupado": "#desafiado# está no meio de um jogo de #jogo#. Tente daqui a pouco.",
+    "desafio": [
+      "#desafiado#, você foi desafiado para um cara ou coroa valendo #valor# Golds!",
+      "",
+      "Para aceitar digite \"aceitar\"",
+      "Para recusar digite \"recusar\""
+    ],
+    "tempo_esgotado": "Jogo cancelado por tempo esgotado!",
+    "recusou": "#desafiado# recusou o cara ou coroa de #desafiante#.",
+    "cancelado": "❌ Alguém ficou sem os #valor# Golds: o cara ou coroa foi cancelado.",
+    "cara": "CARA",
+    "coroa": "COROA",
+    "resultado": [
+      "╭━━━ 🪙 CARA OU COROA 🪙 ━━━╮",
+      "┃",
+      "┃ 🪙 A moeda girou e deu: #lado#!",
+      "┃",
+      "┃ 🏆 Vencedor: #vencedor#",
+      "┃ 😢 Perdedor: #perdedor#",
+      "┃ 💰 Prêmio: #premio# Golds",
+      "┃",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "marque": "Marque alguém com @pessoa ou marque a mensagem de alguém para jogar cara ou coroa!",
+    "si_mesmo": "Você não pode jogar contra você mesmo!",
+    "contra_o_bot": "Não pode jogar contra mim",
+    "resetado": "✅ Jogo de cara ou coroa resetado com sucesso!",
+    "nada_pra_resetar": "Não há nenhum jogo de cara ou coroa em andamento!"
+  },
+  "jackpot": {
+    "opcao": [
+      "#numero# - #aposta# #emoji_gold#",
+      "➜ Chance de Ganhar: #chance#%",
+      "➜ (#base#% + #bonus#% bônus)",
+      "",
+      ""
+    ],
+    "menu": [
+      "🎰 JACKPOT GOLD 🎰",
+      "",
+      "💰 Prêmio Acumulado: #acumulado# #emoji_gold#",
+      "📈 Bônus Atual: +#bonus#% em todas as apostas",
+      "",
+      "Escolha seu valor de aposta:",
+      "",
+      "#opcoes#*DIGITE O NÚMERO DA OPÇÃO*",
+      "",
+      "⚠️ Se ganhar, você receberá TODO o valor acumulado no Jackpot!",
+      "⚠️ Se perder, seu valor apostado será adicionado ao Jackpot.",
+      "",
+      "📊 A cada 1.000 #emoji_gold# acumulados no Jackpot, as chances aumentam em 0.1%!"
+    ],
+    "ganhou": [
+      "╭━━━ 🎰 JACKPOT GOLD 🎰 ━━━╮",
+      "┃",
+      "┃ 💥 JACKPOT! 💥",
+      "┃",
+      "┃ 🎊 PARABÉNS! 🎊",
+      "┃",
+      "┃ 🎯 Você apostou: #aposta# #emoji_gold#",
+      "┃ 💰 Ganhou: #premio# #emoji_gold#",
+      "┃",
+      "┃ 📊 Chance de vitória: #chance#%",
+      "┃ 🎮 Novo saldo: #saldo# #emoji_gold#",
+      "┃",
+      "┃ 🔄 O Jackpot foi zerado!",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "perdeu": [
+      "╭━━━ 🎰 JACKPOT GOLD 🎰 ━━━╮",
+      "┃",
+      "┃ ❌ VOCÊ PERDEU! ❌",
+      "┃",
+      "┃ 🎯 Sua aposta: #aposta# #emoji_gold#",
+      "┃ 📊 Chance de vitória: #chance#%",
+      "┃",
+      "┃ 💰 Seu saldo: #saldo# #emoji_gold#",
+      "┃",
+      "┃ 🎰 Jackpot atual: #acumulado# #emoji_gold#",
+      "┃ ⚡ Tente novamente!",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "sem_gold": "❌ Você precisa ter pelo menos #minimo# #emoji_gold# para jogar no Jackpot.",
+    "sem_valor": "❌ Você não tem #aposta# #emoji_gold# para apostar."
+  },
+  "chuva": {
+    "fim_vazio": [
+      "🌤️ *CHUVA DE GOLD ENCERRADA*",
+      "",
+      "💤 Os *#total# gold* voltaram pra nuvem — ninguém fisgou nada.",
+      "⏳ A próxima cai sem avisar."
+    ],
+    "pessoa": "pessoa",
+    "pessoas": "pessoas",
+    "sobrou": "💤 Sobraram *#sobrou#* gold na nuvem.",
+    "raspado": "🏁 O pote foi raspado até a última moeda!",
+    "fim": [
+      "☔ *CHUVA DE GOLD ENCERRADA*",
+      "",
+      "💰 *#fisgados#* de #total# gold fisgados por *#pegaram#* #pessoas#.",
+      "#sobra#",
+      "⏳ A próxima cai sem avisar."
+    ],
+    "ja_caindo": "☔ Já tem uma chuva de gold caindo agora! Corre pegar.",
+    "espera": "⏳ A próxima chuva de gold neste grupo libera em #minutos# min.",
+    "anuncio": [
+      "☔ *CHUVA DE GOLD!*",
+      "",
+      "💰 *#pote# gold* estão caindo no grupo!",
+      "🏃 Digite `#prefixo#pegar` para fisgar sua parte",
+      "🖐️ Uma fatia por pessoa (#fatia_min#-#fatia_max# gold)",
+      "⏰ #segundos# segundos — ou até raspar o pote!"
+    ],
+    "sem_chuva": "🌤️ Não tem chuva de gold rolando agora.",
+    "ja_pegou": "🖐️ Você já pegou sua parte dessa chuva!",
+    "acabou": "💨 A chuva de gold já passou! Fique esperto na próxima.",
+    "pegou": [
+      "💰 Você fisgou *#valor# gold*!",
+      "☔ Restam *#restante#* no ar."
+    ]
+  },
+  "corrida": {
+    "cancelada": "❌ Corrida cancelada!",
+    "numero_invalido": "❌ Digite um número válido!",
+    "minimo": "❌ Mínimo: #minimo# gold",
+    "maximo": "❌ Máximo: #maximo# gold",
+    "sem_saldo": "❌ Saldo insuficiente! Você tem #saldo# gold",
+    "valor": [
+      "🏇 *CORRIDA DE CAVALOS*",
+      "",
+      "💰 Seu saldo: #saldo# gold",
+      "",
+      "Digite o valor da aposta:",
+      "(Mínimo: #minimo# | Máximo: #maximo#)",
+      "",
+      "Digite 0 para cancelar"
+    ],
+    "confirmar": [
+      "🏇 *CONFIRMAR APOSTA*",
+      "",
+      "💰 Valor: #aposta# gold",
+      "🏆 Prêmio possível: #premio# gold",
+      "",
+      "*1* - Confirmar e escolher cavalo",
+      "*2* - Cancelar"
+    ],
+    "escolha_topo": [
+      "╭━━━⊱「 🏇 ESCOLHA 」⊰━━━╮",
+      "┃",
+      "┃ 💰 Aposta: #aposta# gold",
+      "┃ 🏆 Prêmio: Calculado ao escolher",
+      "┃",
+      "┃ Escolha seu cavalo:",
+      "┃",
+      ""
+    ],
+    "escolha_cavalo": [
+      "┃ #numero# - #cor# #nome# #emoji#",
+      ""
+    ],
+    "escolha_fim": [
+      "┃",
+      "┃ 0 - Cancelar",
+      "┃",
+      "╰━━━⊱「 𝐂𝐎𝐑𝐑𝐈𝐃𝐀 」⊰━━━╯",
+      "",
+      "Escolha uma opção:"
+    ],
+    "pista_topo": [
+      "╭━━━「 🏇 CORRIDA 」━━━╮",
+      "┃ 💰 Aposta: #aposta#g | 🎯 #cavalo#",
+      "┃",
+      ""
+    ],
+    "pista_chegada": [
+      "┃",
+      "┃ 🏆 *CHEGADA!*",
+      "╰━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "pista_rodada": [
+      "┃",
+      "┃ 🔥 Rodada #rodada#...",
+      "╰━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "ganhou": [
+      "┃ 🎉 *VOCÊ GANHOU!*",
+      "┃ 💰 Prêmio: +#premio# gold",
+      ""
+    ],
+    "perdeu": [
+      "┃ 😢 *VOCÊ PERDEU!*",
+      "┃ 💸 Perdeu: -#aposta# gold",
+      ""
+    ],
+    "resultado": [
+      "╭━━━「 🏇 RESULTADO 」━━━╮",
+      "┃",
+      "┃ 🏆 Vencedor: #cor# #vencedor#",
+      "┃ 🎯 Seu cavalo: #cavalo#",
+      "┃",
+      "#desfecho#┃",
+      "┃ 💳 Saldo: #saldo# #emoji_gold#",
+      "┃ 🎮 Restam: #restam# corridas",
+      "┃",
+      "╰━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "sem_chances": "❌ Você já jogou #jogou#/#chances# corridas hoje! Volte amanhã.",
+    "saldo_baixo": [
+      "❌ Saldo insuficiente! Você precisa de pelo menos #minimo# gold.",
+      "Seu saldo: #saldo# gold"
+    ],
+    "de_novo": [
+      "#recado#",
+      "",
+      "Digite novamente ou 0 para cancelar:"
+    ],
+    "preparando": "🏇 Preparando corrida com #cavalo#...",
+    "cavalo_relampago": "Relâmpago",
+    "cavalo_trovao": "Trovão",
+    "cavalo_ventania": "Ventania",
+    "cavalo_estrela": "Estrela",
+    "cavalo_furacao": "Furacão"
+  },
+  "bolao": {
+    "tempo_invalido": "❌ Tempo inválido. Para #nome#: entre #min# e #max#",
+    "minuto": "minuto",
+    "minutos": "minutos",
+    "hora": "hora",
+    "horas": "horas",
+    "dia": "dia",
+    "dias": "dias",
+    "finalizando": "Finalizando...",
+    "fim_devolvido": [
+      "╭━━━ 🎫 BOLÃO ENCERRADO 🎫 ━━━╮",
+      "┃",
+      "┃ ⏰ O bolão terminou com apenas",
+      "┃ 1 participante.",
+      "┃",
+      "┃ 💰 #participante# teve",
+      "┃ seus #valor# #emoji_gold# devolvidos.",
+      "┃",
+      "┃ 🎲 Tente novamente com mais pessoas!",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "fim_sorteado": [
+      "╭━━━ 🎫 BOLÃO FINALIZADO 🎫 ━━━╮",
+      "┃",
+      "┃ 🎉 TEMOS UM VENCEDOR! 🎉",
+      "┃",
+      "┃ 🏆 #vencedor#",
+      "┃ ganhou #premio# #emoji_gold#!",
+      "┃",
+      "┃ 👥 Participantes: #participantes#",
+      "┃ 💰 Novo saldo: #saldo# #emoji_gold#",
+      "┃",
+      "┃ 🙏 Obrigado a todos que participaram!",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "motivo": [
+      "",
+      "┃ (#motivo#)"
+    ],
+    "cancelado": [
+      "╭━━━ 🎫 BOLÃO CANCELADO 🎫 ━━━╮",
+      "┃",
+      "┃ 🚫 O bolão foi cancelado#motivo#.",
+      "┃",
+      "┃ 💰 #estornados# participante(s) receberam",
+      "┃ #valor# #emoji_gold# de volta.",
+      "┃",
+      "┃ 🎲 Um novo bolão já pode ser criado.",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "ja_existe": "❌ Já existe um bolão ativo neste grupo. Aguarde a finalização ou participe com #prefixo##cmd#",
+    "valor_invalido": [
+      "❌ Valor inválido. Use entre #minimo# e #maximo# #emoji_gold#",
+      "",
+      "Exemplo: #prefixo##cmd# 50",
+      "Ou com tempo customizado: #prefixo##cmd# 50 5h"
+    ],
+    "tempo_formato": [
+      "❌ Formato de tempo inválido. Use: Nm (minutos), Nh (horas), Nd (dias)",
+      "",
+      "Exemplos:",
+      "- #prefixo##cmd# 50 30m (30 minutos)",
+      "- #prefixo##cmd# 50 5h (5 horas)",
+      "- #prefixo##cmd# 50 2d (2 dias)"
+    ],
+    "iniciado": [
+      "╭━━━ 🎫 BOLÃO GOLD 🎫 ━━━╮",
+      "┃",
+      "┃ 🎲 BOLÃO INICIADO! 🎲",
+      "┃",
+      "┃ #criador# iniciou um bolão",
+      "┃ com aposta de #aposta# #emoji_gold#!",
+      "┃",
+      "┃ 👥 Participantes: 1",
+      "┃ 💰 Prêmio acumulado: #aposta# #emoji_gold#",
+      "┃",
+      "┃ ⏰ Prazo: #prazo#",
+      "┃ 🎯 Ganhador será sorteado automaticamente",
+      "┃",
+      "┃ 💡 Para participar, digite:",
+      "┃ #prefixo##cmd#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "entrou": [
+      "🎫 #participante# entrou no bolão!",
+      "",
+      "👥 Participantes: #participantes#",
+      "💰 Prêmio acumulado: #premio# #emoji_gold#",
+      "",
+      "💡 Use #prefixo##cmd# status para ver detalhes"
+    ],
+    "nao_existe": [
+      "❌ Não há bolão ativo. Inicie um com #prefixo##cmd# [valor]",
+      "",
+      "Exemplo: #prefixo##cmd# 50",
+      "Ou: #prefixo##cmd# 100 5h"
+    ],
+    "ja_esta": "❌ Você já está participando do bolão!",
+    "sem_saldo": "❌ Você não tem #aposta# #emoji_gold#. Seu saldo: #saldo# #emoji_gold#",
+    "status_vazio": [
+      "❌ Não há bolão ativo neste grupo.",
+      "",
+      "Para iniciar um bolão:",
+      "#prefixo##cmd# [valor]",
+      "",
+      "Exemplo: #prefixo##cmd# 50"
+    ],
+    "status_item": [
+      "┃ #numero#. #participante#",
+      ""
+    ],
+    "status_mais": [
+      "┃ ... e mais #mais#",
+      ""
+    ],
+    "status": [
+      "╭━━━ 🎫 STATUS DO BOLÃO 🎫 ━━━╮",
+      "┃",
+      "┃ 💰 INFORMAÇÕES:",
+      "┃ ├ Aposta: #aposta# #emoji_gold#",
+      "┃ ├ Prêmio: #premio# #emoji_gold#",
+      "┃ ├ Participantes: #participantes#",
+      "┃ ├ Tempo restante: #restante#",
+      "┃ └ Finaliza às: #termina#",
+      "┃",
+      "┃ 👥 PARTICIPANTES:",
+      "#lista#┃",
+      "┃ 💡 Para participar:",
+      "┃ #prefixo##cmd#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "so_admins": "❌ Apenas administradores podem #acao# o bolão.",
+    "acao_cancelar": "cancelar",
+    "acao_finalizar": "finalizar",
+    "nenhum": "❌ Não há bolão em andamento neste grupo.",
+    "motivo_admin": "cancelado por um administrador"
+  },
+  "caixa": {
+    "achado_bomba": "💥 BOOOOM! Você pegou uma bomba e perdeu tudo!",
+    "achado_diamante": "💎 DIAMANTE ESPECIAL! +#valor# gold!",
+    "achado_jackpot": "🏆 JACKPOT RARO! Você ganhou #valor# gold! 🎰",
+    "achado_premio": "🎁 Parabéns! Você ganhou #valor# gold!",
+    "jogo": [
+      "╭━━━━━━━━━━━━━━━━━╮",
+      "┃ 🎁 *CAIXA MISTERIOSA* 🎁",
+      "╰━━━━━━━━━━━━━━━━━╯",
+      "",
+      "🎯 *Jogador:* #jogador#",
+      "💰 *Aposta:* #aposta# #emoji_gold#",
+      "🎁 *Caixas restantes:* #restantes#",
+      "💎 *Prêmios coletados:* #coletado# #emoji_gold#",
+      "",
+      "╭━ RESULTADO ━╮",
+      "┃ 📦 *Caixa:* #caixa#",
+      "╰━━━━━━━━━━━╯",
+      "",
+      "╭━  CAIXAS  ━╮",
+      "#caixas#",
+      "╰━━━━━━━━╯"
+    ],
+    "jogo_segue": [
+      "",
+      "",
+      "🎲 *Digite um número (1-9) ou:*",
+      "💰 *parar* - Coletar prêmios",
+      "🚪 *sair* - Cancelar jogo",
+      "⏰ *Você tem #tempo# segundos para escolher!*"
+    ],
+    "jogo_bomba": [
+      "",
+      "",
+      "💥 *GAME OVER!* 💥",
+      "🚫 Você pegou uma bomba e perdeu tudo!",
+      "💸 Perdeu: #aposta# #emoji_gold#"
+    ],
+    "jogo_fim": [
+      "",
+      "",
+      "🎉 *JOGO FINALIZADO!* 🎉",
+      "💰 Prêmio total: #premio# #emoji_gold#",
+      "📈 Lucro: #lucro# #emoji_gold#"
+    ],
+    "parou": [
+      "🎯 *JOGO FINALIZADO!* 🎯",
+      "",
+      "🏆 *Resultado final:*",
+      "👤 *Jogador:* #jogador#",
+      "🎁 *Caixas abertas:* #abertas#",
+      "💰 *Prêmio coletado:* #premio# #emoji_gold#",
+      "",
+      "🎉 Parabéns por jogar com segurança!",
+      "💡 Seus prêmios foram adicionados ao seu saldo."
+    ],
+    "saiu": [
+      "🚪 *JOGO CANCELADO* 🚪",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "💸 *Perdeu:* #aposta# gold",
+      "📊 *Caixas abertas:* #abertas#",
+      "",
+      "⚠️ Você saiu do jogo sem coletar os prêmios."
+    ],
+    "tempo": [
+      "⏰ *TEMPO ESGOTADO!* ⏰",
+      "",
+      "🎁 Seu jogo de Caixa Misteriosa expirou!",
+      "👤 *Jogador:* #jogador#",
+      "💸 *Perdeu:* #aposta# gold",
+      "⏳ *Tempo limite:* #tempo# segundos",
+      "📦 *Caixas abertas:* #abertas#",
+      "💰 *Prêmios perdidos:* #premio# gold",
+      "",
+      "💡 *Próxima vez seja mais rápido!*"
+    ],
+    "limite": [
+      "⏰ *LIMITE DIÁRIO ATINGIDO!*",
+      "",
+      "🎁 Você já jogou *#jogou#/#max#* vezes hoje",
+      "⭐ Limite diário: #max# partidas",
+      "🔄 Reset automático: Todo dia às 00:00",
+      "",
+      "💡 Volte amanhã para jogar novamente!"
+    ],
+    "ajuda": [
+      "💰 *CAIXA MISTERIOSA* 💰",
+      "",
+      "🎁 *Como jogar:*",
+      "• 9 caixas numeradas (1-9)",
+      "• Cada caixa pode ter prêmios ou bombas 💣",
+      "• Você pode abrir TODAS as caixas seguras",
+      "• Pare quando quiser para guardar os prêmios!",
+      "• Se pegar uma bomba, perde tudo",
+      "⏰ • Você tem #tempo# segundos para CADA escolha!",
+      "",
+      "🎯 *Sistema inteligente:*",
+      "• 1-5 bombas aleatórias por jogo",
+      "• Menos bombas = mais caixas seguras",
+      "• Mais bombas = prêmios maiores por caixa",
+      "• Matemática justa: 9 - bombas = caixas disponíveis",
+      "",
+      "🎮 *Uso:* #comando# <valor>",
+      "📝 *Exemplo:* #comando# 50",
+      "💡 *Limite:* #minimo# a #maximo# gold",
+      "",
+      "⭐ *Chances hoje:* #jogou#/#chances#"
+    ],
+    "largada": [
+      "╭━━━━━━━━━━━━━━━━━╮",
+      "┃ 🎁 *CAIXA MISTERIOSA* 🎁",
+      "╰━━━━━━━━━━━━━━━━━╯",
+      "",
+      "🎯 *Jogador:* #jogador#",
+      "💰 *Aposta:* #aposta# #emoji_gold#",
+      "🎲 *Dificuldade:* #nivel#",
+      "📊 *#lucro#*",
+      "💣 *Bombas:* #bombas#",
+      "✅ *Caixas seguras:* #seguras#",
+      "🎰 *Especial:* #especial#",
+      "⏰ *Tempo por escolha:* #tempo# segundos",
+      "⭐ *Chances restantes:* #restam#/#chances#",
+      "💎 *Prêmios coletados:* 0 #emoji_gold#",
+      "",
+      "╭━ CAIXAS ━╮",
+      "┃ 1️⃣2️⃣3️⃣",
+      "┃ 4️⃣5️⃣6️⃣",
+      "┃ 7️⃣8️⃣9️⃣",
+      "╰━━━━━━━╯",
+      "",
+      "🎲 *Digite um número (1-9) para abrir uma caixa*",
+      "⚠️ *Cuidado! Este jogo tem #bombas# #palavra_bomba#* 💣",
+      "✨ *Você pode abrir TODAS as #seguras# caixas seguras!*",
+      "💰 *Digite \"parar\" para coletar prêmios*",
+      "🚪 *Digite \"sair\" para cancelar*",
+      "⏰ *Você tem #tempo# segundos para cada escolha!*",
+      "",
+      "💡 *Estratégia:* #estrategia#"
+    ],
+    "nivel_1": "🟢 FÁCIL (1 bomba)",
+    "lucro_1": "Lucro estimado: +20%",
+    "nivel_2": "🟡 NORMAL (2 bombas)",
+    "lucro_2": "Lucro estimado: +40%",
+    "nivel_3": "🟠 MÉDIO (3 bombas)",
+    "lucro_3": "Lucro estimado: +80%",
+    "nivel_4": "🔴 DIFÍCIL (4 bombas)",
+    "lucro_4": "Lucro estimado: +140%",
+    "nivel_5": "⚫ EXTREMO (5 bombas)",
+    "lucro_5": "Lucro estimado: +200%",
+    "especial_raro": "🏆 *JACKPOT RARO* presente!",
+    "especial_normal": "🎁 Prêmios normais",
+    "bomba": "bomba",
+    "bombas": "bombas",
+    "estrategia_alta": "Risco alto = recompensa alta!",
+    "estrategia_normal": "Mais bombas = prêmios maiores!",
+    "ja_jogando": [
+      "🎁 Você já tem um jogo de Caixa Misteriosa ativo!",
+      "Digite um número (1-9), \"parar\" ou \"sair\"."
+    ],
+    "sem_saldo": [
+      "❌ Você não tem gold suficiente!",
+      "💰 Seu saldo: #saldo# #emoji_gold#",
+      "💸 Aposta: #aposta# #emoji_gold#"
+    ],
+    "minimo": "❌ Aposta mínima: #minimo# #emoji_gold#",
+    "maximo": "❌ Aposta máxima: #maximo# #emoji_gold#",
+    "esperar": "⏰ Aguarde #minutos# minutos antes de jogar novamente!",
+    "ja_aberta": "❌ A caixa #numero# já foi aberta! Escolha outra caixa."
+  },
+  "jogos": {
+    "ocupado": "🎮 Você está no meio de um jogo de #jogo#! Termine (ou saia dele) antes de abrir outra coisa.",
+    "caixa": "Caixa Misteriosa",
+    "combine": "Combine Emojis",
+    "sequencia": "Sequência Misteriosa",
+    "blackjack": "Blackjack (21)",
+    "raspadinha": "Raspadinha",
+    "memoria": "Memória",
+    "menu_expirado": "⏰ Tempo esgotado. Menu expirado automaticamente."
+  },
+  "combine": {
+    "nivel_facil": "Fácil",
+    "nivel_medio": "Médio",
+    "nivel_dificil": "Difícil",
+    "nivel_expert": "Expert",
+    "pergunta": [
+      "🧩 *Combine estes emojis:*",
+      "#emojis#",
+      "",
+      "❓ *O que estes emojis representam juntos?*",
+      "⏱️ *Tempo:* #tempo# segundos",
+      "",
+      "💡 *Digite sua resposta ou \"desistir\" para sair*"
+    ],
+    "largada": [
+      "🧩 *COMBINE OS EMOJIS* 🧩",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "🎯 *Rodada:* 1",
+      "📊 *Dificuldade:* #nivel#",
+      "💰 *Aposta:* #aposta# #emoji_gold#",
+      "🔥 *Acertos consecutivos:* 0",
+      "✨ *Multiplicador:* 1.0x",
+      "",
+      "#pergunta#"
+    ],
+    "rodada": [
+      "🧩 *COMBINE OS EMOJIS* 🧩",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "🎯 *Rodada:* #rodada#",
+      "📊 *Dificuldade:* #nivel#",
+      "🔥 *Acertos consecutivos:* #acertos#",
+      "✨ *Multiplicador:* #multiplicador#x",
+      "",
+      "✅ *Resposta anterior:* \"#resposta#\"",
+      "💰 *Ganhou agora:* +#ganho# gold",
+      "💎 *Total ganho:* #total# gold",
+      "",
+      "#pergunta#"
+    ],
+    "fim_tempo_titulo": "⏰ *TEMPO ESGOTADO!*",
+    "fim_tempo": "Você demorou demais para responder!",
+    "fim_desistiu_titulo": "🏳️ *JOGO ABANDONADO!*",
+    "fim_desistiu": "Você desistiu do desafio!",
+    "aceita": "• #resposta#",
+    "fim_errou_titulo": "❌ *RESPOSTA ERRADA!*",
+    "fim_errou": [
+      "*Respostas aceitas:*",
+      "#aceitas#",
+      "",
+      "*Você respondeu:* \"#resposta#\""
+    ],
+    "fim_ganho": [
+      "",
+      "💰 *Gold ganho:* #ganho#"
+    ],
+    "fim_aposta": [
+      "",
+      "💸 *Aposta perdida:* -#aposta# gold"
+    ],
+    "fim": [
+      "#titulo#",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "🎯 *Rodadas completadas:* #rodadas#",
+      "✅ *Acertos totais:* #acertos#",
+      "🔥 *Melhor sequência:* #acertos# acertos#contas#",
+      "",
+      "#detalhe#",
+      "",
+      "🧩 *Última combinação:*",
+      "#emojis#",
+      "",
+      "🎮 *Jogue novamente para melhorar sua pontuação!*"
+    ],
+    "ajuda": [
+      "🧩 *COMBINE OS EMOJIS* 🧩",
+      "",
+      "🎯 *Como jogar:*",
+      "• Interprete o que os emojis representam juntos",
+      "• Várias respostas corretas são aceitas",
+      "• Dificuldade aumenta a cada rodada",
+      "• Acertos consecutivos = combo de bônus!",
+      "⏰ • Você tem #tempo# segundos para cada resposta",
+      "",
+      "🧩 *Exemplos:*",
+      "• 🍕🇮🇹 = \"pizza italiana\"",
+      "• 🐱❤️ = \"gato carinhoso\"",
+      "• 🌙⭐ = \"noite estrelada\"",
+      "• 🦅🗽🇺🇸 = \"estatua da liberdade\"",
+      "",
+      "💰 *Recompensas:*",
+      "• Base: 15 gold",
+      "• Fácil: +0, Médio: +5, Difícil: +10, Expert: +20",
+      "• Multiplicador: até 4x por acertos consecutivos",
+      "",
+      "🎮 *Uso:* #comando# <valor>",
+      "📝 *Exemplo:* #comando# 25",
+      "💡 *Mínimo:* 10 gold",
+      "",
+      "💭 *Dica:* Pense fora da caixa!"
+    ],
+    "ja_jogando": [
+      "🧩 Você já tem um jogo de Combine Emojis ativo!",
+      "Digite sua interpretação dos emojis ou \"desistir\"."
+    ]
+  },
+  "sequencia": {
+    "regra_aritmetica": "Sequência aritmética (+#passo# a cada termo)",
+    "regra_geometrica": "Sequência geométrica (×#razao# a cada termo)",
+    "regra_fibonacci": "Sequência de Fibonacci (cada termo é a soma dos dois anteriores)",
+    "regra_quadrados": "Sequência de quadrados perfeitos",
+    "regra_cubos": "Sequência de cubos perfeitos (n³)",
+    "regra_primos": "Sequência de números primos",
+    "regra_triangular": "Sequência triangular (n×(n+1)/2)",
+    "regra_potencias": "Potências de #base# (#base#ⁿ)",
+    "regra_fatorial": "Sequência fatorial (n!)",
+    "regra_catalan": "Números de Catalan",
+    "regra_lucas": "Sequência de Lucas",
+    "facil": "Fácil",
+    "medio": "Médio",
+    "dificil": "Difícil",
+    "expert": "Expert",
+    "pergunta": [
+      "🔢 *Sequência:*",
+      "#termos# → ?",
+      "",
+      "❓ *Qual é o próximo número?*",
+      "⏱️ *Tempo:* #tempo# segundos",
+      "",
+      "💡 *Digite o número ou \"parar\" para encerrar*"
+    ],
+    "largada": [
+      "🧠 *SEQUÊNCIA MISTERIOSA* 🧠",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "🎯 *Rodada:* 1",
+      "📊 *Dificuldade:* #dificuldade#",
+      "💰 *Aposta:* #aposta# #emoji_gold#",
+      "🔥 *Acertos consecutivos:* 0",
+      "✨ *Multiplicador:* 1.0x",
+      "",
+      "#pergunta#"
+    ],
+    "rodada": [
+      "🧠 *SEQUÊNCIA MISTERIOSA* 🧠",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "🎯 *Rodada:* #rodada#",
+      "📊 *Dificuldade:* #dificuldade#",
+      "🔥 *Acertos consecutivos:* #acertos#",
+      "✨ *Multiplicador:* #multiplicador#x",
+      "",
+      "💰 *Ganhou agora:* +#ganho# gold",
+      "💎 *Total ganho:* #total# gold",
+      "",
+      "#pergunta#"
+    ],
+    "fim_tempo_titulo": "⏰ *TEMPO ESGOTADO!*",
+    "fim_tempo": "Você demorou demais para responder!",
+    "fim_parou_titulo": "✅ *JOGO ENCERRADO!*",
+    "fim_parou": "Você parou o jogo e manteve seus ganhos!",
+    "fim_errou": "A resposta correta era: **#correta#**",
+    "fim_respondeu": [
+      "",
+      "Você respondeu: **#resposta#**"
+    ],
+    "fim_errou_titulo": "❌ *RESPOSTA ERRADA!*",
+    "fim_ganho": [
+      "",
+      "💰 *Gold ganho nas rodadas:* +#ganho#"
+    ],
+    "fim_balanco": [
+      "",
+      "💸 *Aposta inicial:* -#aposta#",
+      "📊 *Balanço final:* #balanco# gold"
+    ],
+    "fim": [
+      "#titulo#",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "🎯 *Rodadas completadas:* #rodadas#",
+      "✅ *Acertos totais:* #acertos#",
+      "🔥 *Melhor sequência:* #acertos# acertos#contas#",
+      "",
+      "#detalhe#",
+      "",
+      "🧮 *Regra da última sequência:*",
+      "#regra#",
+      "",
+      "🎮 *Jogue novamente para melhorar sua pontuação!*"
+    ],
+    "ajuda": [
+      "🧠 *SEQUÊNCIA MISTERIOSA* 🧠",
+      "",
+      "🎯 *Como jogar:*",
+      "• Descubra o padrão matemático",
+      "• Digite o próximo número da sequência",
+      "• Acertos consecutivos = multiplicador de bônus!",
+      "• Dificuldade aumenta a cada 3 rodadas",
+      "⏰ • Você tem #tempo# segundos para cada resposta",
+      "",
+      "🧮 *Tipos de sequência:*",
+      "• Fácil: Aritmética, Geométrica",
+      "• Médio: Fibonacci, Quadrados, Cubos",
+      "• Difícil: Primos, Triangular, Potências",
+      "• Expert: Factorial, Catalan, Lucas",
+      "",
+      "💰 *Recompensas:*",
+      "• Base: 10 gold + 2 por rodada",
+      "• Multiplicador: até 5x por acertos consecutivos",
+      "• Quanto mais longe, mais gold!",
+      "",
+      "🎮 *Uso:* #comando# <valor>",
+      "📝 *Exemplo:* #comando# 50",
+      "💡 *Mínimo:* 10 gold",
+      "",
+      "🎲 *Estratégia:* Matemática é sua amiga!"
+    ],
+    "ja_jogando": [
+      "🧠 Você já tem um jogo de Sequência Misteriosa ativo!",
+      "Digite o próximo número da sequência ou \"desistir\"."
+    ]
+  },
+  "aposta": {
+    "sem_saldo": [
+      "❌ Você não tem gold suficiente!",
+      "💰 Seu saldo: #saldo# #emoji_gold#",
+      "💸 Aposta: #aposta# #emoji_gold#"
+    ],
+    "minima": "❌ Aposta mínima: #minima# #emoji_gold#"
+  },
+  "zerar": {
+    "pergunta": [
+      "⚠️ ATENÇÃO! ⚠️",
+      "",
+      "Você está prestes a zerar TODO O GOLD do grupo.",
+      "Isso irá remover TODOS os saldos e rankings.",
+      "Esta ação NÃO pode ser desfeita!",
+      "",
+      "Para confirmar, responda esta mensagem com \"CONFIRMAR\" ou \"SIM\" nos próximos #prazo# segundos.",
+      "Para cancelar, responda com \"CANCELAR\" ou \"NÃO\"."
+    ],
+    "feito": [
+      "╭━━━ 💰 GOLD RESETADO 💰 ━━━╮",
+      "┃",
+      "┃ ✅ RESET CONCLUÍDO!",
+      "┃",
+      "┃ 🔄 Todos os saldos foram zerados",
+      "┃ 📊 Ranking foi reiniciado",
+      "┃ 🎯 Bolão e jackpot foram limpos",
+      "┃",
+      "┃ 👑 Ação realizada pelo dono",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "pendente": "⚠️ Já existe uma solicitação de reset pendente. Responda com \"CONFIRMAR\" ou \"SIM\" para confirmar ou \"CANCELAR\" ou \"NÃO\" para cancelar.",
+    "tempo_esgotado": "⏱️ Tempo esgotado! O reset foi cancelado.",
+    "cancelado": "✅ Reset de gold cancelado pelo usuário."
+  },
+  "palavras": {
+    "anagrama": "anagrama",
+    "charada": "charada",
+    "ja_rolando": [
+      "⏳ Já tem um *#tipo#* rolando neste grupo há #segundos#s.",
+      "Responda com `#prefixo#resp <palavra>` ou espere acabar."
+    ],
+    "rodape": [
+      "📝 Responda com `#prefixo#resp <palavra>`",
+      "💰 Quanto mais rápido, mais gold (40 → 15)",
+      "⏰ #minutos# minutos"
+    ],
+    "charada_texto": [
+      "🤔 *CHARADA*",
+      "",
+      "#charada#",
+      "",
+      "#rodape#"
+    ],
+    "anagrama_texto": [
+      "🔤 *ANAGRAMA*",
+      "",
+      "Que palavra é esta?",
+      "",
+      "*#embaralhada#*",
+      "",
+      "#rodape#"
+    ],
+    "acertou": [
+      "🎉 *ACERTOU!*",
+      "",
+      "✅ Resposta: *#resposta#*",
+      "⏱️ Em #segundos#s",
+      ""
+    ],
+    "limite": "#cabeca#🚫 Limite de prêmios de hoje atingido — sem gold nesta rodada.",
+    "premio": "#cabeca#💰 +#recompensa# gold"
+  },
+  "saudacao": {
+    "madrugada": "Boa madrugada",
+    "dia": "Bom dia",
+    "tarde": "Boa tarde",
+    "noite": "Boa noite"
+  },
+  "emprestimo": {
+    "valor_min": "O valor mínimo é #minimo# gold.",
+    "valor_max": "O valor máximo é #maximo# gold.",
+    "juros": "Os juros vão de #minimo#% a #maximo#%.",
+    "prazo": "O prazo vai de #minimo# a #maximo# dias.",
+    "vencida": "⚠️ vencida há #dias#d",
+    "vence_hoje": "vence hoje",
+    "vence_em": "vence em #dias#d",
+    "sem_proposta": "❌ Você não tem proposta de empréstimo em aberto (ou ela já expirou).",
+    "aceito": [
+      "✅ *EMPRÉSTIMO ACEITO*",
+      "",
+      "💰 Você recebeu *#valor#* gold",
+      "💳 Deve devolver *#total#* até #vence#",
+      "",
+      "📝 Quite com `#prefixo#pagardivida`"
+    ],
+    "credor_sem_saldo": "❌ Quem ofereceu não tem mais os #valor# gold. A proposta foi cancelada.",
+    "nao_moveu": "❌ Não consegui mover o gold. A proposta continua de pé — tente de novo.",
+    "recusada": "❌ Proposta de empréstimo recusada.",
+    "nada_pra_recusar": "ℹ️ Você não tem proposta de empréstimo em aberto.",
+    "marque": [
+      "❌ Marque quem vai receber.",
+      "ex.: `#prefixo#emprestar @fulano 500`"
+    ],
+    "si_mesmo": "❌ Você não pode emprestar para si mesmo.",
+    "so_numeros": [
+      "❌ Use só números inteiros: valor, juros (%) e dias.",
+      "ex.: `#prefixo#emprestar @fulano 500 10 7`"
+    ],
+    "diga_valor": [
+      "❌ Diga o valor.",
+      "ex.: `#prefixo#emprestar @fulano 500`"
+    ],
+    "erro": "❌ #erro#",
+    "sem_saldo": "❌ Você tem #saldo# gold e quer emprestar #valor#.",
+    "proposta": [
+      "🤝 *PROPOSTA DE EMPRÉSTIMO*",
+      "",
+      "#devedor#, oferta de #credor#:",
+      "",
+      "💰 Recebe agora: *#valor#* gold",
+      "📈 Juros: *#juros#%*",
+      "💳 Devolve: *#total#* gold",
+      "📅 Prazo: *#dias#* dias",
+      "",
+      "✅ `#prefixo#divida-aceitar`",
+      "❌ `#prefixo#divida-recusar`",
+      "⏰ A proposta expira em #minutos# minutos."
+    ],
+    "nada": "✅ Você não deve nem tem a receber neste grupo.",
+    "linha": "   `##id#` *#total#* gold — #quem# — #situacao#",
+    "lista_topo": [
+      "💳 *EMPRÉSTIMOS*",
+      ""
+    ],
+    "lista_devo": [
+      "",
+      "🔴 *Você deve* (#quantas#)",
+      "#linhas#",
+      "",
+      "📝 Quite com `#prefixo#pagardivida <id>`",
+      ""
+    ],
+    "lista_recebo": [
+      "",
+      "🟢 *A receber* (#quantas#)",
+      "#linhas#",
+      ""
+    ],
+    "id_nao_achado": "❌ Não achei dívida com id #id#. Veja em `#prefixo#minhasdividas`.",
+    "quitada": [
+      "✅ *DÍVIDA QUITADA*",
+      "",
+      "💳 Pagou *#total#* gold a #credor#",
+      "📊 Dívidas restantes: *#restantes#*"
+    ],
+    "nao_deve": "✅ Você não deve nada neste grupo.",
+    "pagar_sem_saldo": "❌ A dívida é de *#total#* gold e você tem *#saldo#*.",
+    "pagar_nao_moveu": "❌ Não consegui mover o gold. A dívida continua em aberto — tente de novo."
+  },
+  "diaria": {
+    "item_diaria": "+#valor#",
+    "volta": "🔄",
+    "item_salario": "#emoji#+#valor# (#volta#D#dia#)",
+    "item_rendimento": "📈+#valor# (#taxa#%)",
+    "caixa": [
+      "#ler_mais##saudacao#",
+      "┌──⭓ 『 Recompensa Diária 』",
+      "│⎋ Usuário: #usuario#",
+      "│⎋ Recebeu: #total# Gold (#itens#) ✨",
+      "│⎋ Gold: #antes# → #saldo# #emoji_gold#",
+      "└──⭓",
+      "",
+      "💡 Use #prefixo#menu para ver os comandos de gold!"
+    ],
+    "cobranca_erro": "❌ Não consegui debitar o gold do comando. Tente de novo.",
+    "cobranca_paga": "💸 *-#preco#* #emoji_gold# pelo comando *#comando#* (saldo: *#saldo#* #emoji_gold#).",
+    "cobranca_sem_saldo": [
+      "💰 O comando *#comando#* custa *#preco#* #emoji_gold#",
+      "",
+      "❌ Saldo insuficiente — você tem *#saldo#* #emoji_gold#."
+    ]
+  },
+  "conquistas": {
+    "iniciante": "Iniciante",
+    "aprendiz": "Aprendiz",
+    "dedicado": "Dedicado",
+    "persistente": "Persistente",
+    "ativo": "Ativo",
+    "experiente": "Experiente",
+    "veterano": "Veterano",
+    "campeao": "Campeão",
+    "mestre": "Mestre",
+    "lenda": "Lenda",
+    "perfeccionista": "Perfeccionista",
+    "velocista": "Velocista",
+    "noturno": "Coruja Noturna"
+  },
+  "emojigold": {
+    "desafio_do_dia": [
+      "╭━━━━━━━━━━━━━━╮",
+      "┃ ⭐ 𝐄𝐌𝐎𝐉𝐈 𝐃𝐎 𝐃𝐈𝐀 ⭐",
+      "╰━━━━━━━━━━━━━━╯",
+      "",
+      "🌟 *DESAFIO ESPECIAL!*",
+      "",
+      "📌 Emoji para: *#palavra#*",
+      "💎 Prêmio ÚNICO: *#premio# Golds*",
+      "⚡ Apenas o PRIMEIRO acerta ganha!",
+      "",
+      "🔥 Este é o emoji especial do dia!"
+    ],
+    "desafio_noturno": [
+      "╭━━━━━━━━━━━━━━╮",
+      "┃ 🌙 𝐌𝐎𝐃𝐎 𝐍𝐎𝐓𝐔𝐑𝐍𝐎 🌙",
+      "╰━━━━━━━━━━━━━━╯",
+      "",
+      "🎯 *DESAFIO INSÔNIA!*",
+      "",
+      "📌 Emoji para: *#palavra#*",
+      "🏆 Prêmio: *#premio# Golds* (3x) 🌙",
+      "⚡ O primeiro a acertar, ganha!",
+      "",
+      "💡 *#prefixo#mencgold* para alertas"
+    ],
+    "multi_grupal": [
+      "👥 Multiplicador grupal: *#multi#x*",
+      ""
+    ],
+    "desafio": [
+      "╭━━━━━━━━━━━━━━╮",
+      "┃ #emoji_bot# 𝐄𝐌𝐎𝐉𝐈 𝐆𝐎𝐋𝐃 #emoji_bot#",
+      "╰━━━━━━━━━━━━━━╯",
+      "",
+      "🎯 *NOVO DESAFIO!*",
+      "",
+      "📌 Emoji para: *#palavra#*",
+      "🏆 Prêmio: *#premio# Golds*",
+      "#grupal#⚡ O primeiro a acertar, ganha!",
+      "",
+      "💡 *#prefixo#mencgold* para alertas"
+    ],
+    "acerto": [
+      "┏━━━━━━━━━━━━━┓",
+      "┃ 🎉 𝐀𝐂𝐄𝐑𝐓𝐎𝐔! 🎉",
+      "┗━━━━━━━━━━━━━┛",
+      "",
+      "✅ Resposta correta!",
+      "💰 *+#ganho#* Golds",
+      "⭐ *+#pontos#* Pontos",
+      ""
+    ],
+    "acerto_combo": [
+      "🔥 Combo: *#sequencia#* | Multiplicador: *#multi#x*",
+      "",
+      "🚀 Continue a sequência!"
+    ],
+    "acerto_segue": [
+      "",
+      "🔥 Continue jogando!"
+    ],
+    "acerto_perderam": [
+      "",
+      "💔 *Perderam o combo:* #lista#"
+    ],
+    "conquista": [
+      "┏━━━━━━━━━━━━━━━━┓",
+      "┃ 🏆 𝐂𝐎𝐍𝐐𝐔𝐈𝐒𝐓𝐀! 🏆",
+      "┗━━━━━━━━━━━━━━━━┛",
+      "",
+      "#emoji# *#nome#*",
+      "✨ Desbloqueada!",
+      "",
+      "💰 Recompensa: *+#gold#* Golds",
+      "🎉 Parabéns pelo feito!"
+    ],
+    "ranking_dia_topo": [
+      "╔══════════════════╗",
+      "║ 🏆 RANKING DIÁRIO",
+      "║  📅 #data#",
+      "╚══════════════════╝",
+      "",
+      ""
+    ],
+    "ranking_dia_premiado": [
+      "#medalha# #usuario#",
+      "├ 📊 #pontos# pontos",
+      "└ 💰 #antes# → +#premio# → #depois#",
+      "",
+      ""
+    ],
+    "ranking_dia_linha": [
+      "#posicao#º #usuario# • #pontos# pts • 💰 #gold#",
+      ""
+    ],
+    "ranking_dia_fim": [
+      "━━━━━━━━━━━━━━━━━━",
+      "✨ Parabéns! Reset amanhã."
+    ],
+    "ranking_mes_topo": [
+      "╔══════════════════╗",
+      "║ 🏆 RANKING MENSAL",
+      "║  📅 #mes#",
+      "╚══════════════════╝",
+      "",
+      ""
+    ],
+    "ranking_mes_linha": [
+      "#medalha# #usuario#",
+      "├ 📊 #pontos# pts (mês)",
+      "└ 💰 #gold#",
+      "",
+      ""
+    ],
+    "ranking_mes_fim": [
+      "━━━━━━━━━━━━━━━━━━",
+      "🔄 Novo mês! Reset completo."
+    ],
+    "desligado": [
+      "❌ O sistema EmojiGold não está ativado neste grupo!",
+      "Peça para um administrador ativar com #prefixo#emojigold"
+    ],
+    "perdeu_combo": "#usuario# (#sequencia#)",
+    "remover_uso": [
+      "❌ Formato incorreto! Use: #prefixo#removeemojigold palavra",
+      "Exemplo: #prefixo#removeemojigold Gato"
+    ],
+    "nao_cadastrada": "❌ A palavra \"#palavra#\" não está cadastrada!",
+    "removido": "✅ Emoji da palavra \"#palavra#\" removido com sucesso!",
+    "adicionar_uso": [
+      "❌ Formato incorreto! Use: #prefixo#addemojigold palavra, emoji",
+      "Exemplo: #prefixo#addemojigold Gato, 🐱"
+    ],
+    "nao_e_emoji": "❌ O valor \"#emoji#\" não parece ser um emoji válido!",
+    "adicionado": [
+      "✅ Emoji adicionado com sucesso!",
+      "Palavra: #palavra#",
+      "Emoji: #emoji#"
+    ],
+    "ativado": [
+      "✅ *EMOJIGOLD ATIVADO!* 🎮 🎯 🎪",
+      "",
+      "📱 *Como funciona:*",
+      "- A cada hora será enviada uma palavra-desafio",
+      "- Envie o emoji correspondente à palavra",
+      "- Primeiro a acertar ganha *#gold# Golds* 💰 e *#pontos# ponto* ⭐",
+      "- Use #prefixo#mencgold para receber notificações",
+      "",
+      "🏆 *Ranking diário (TOP 5):*",
+      "- 🥇 1º lugar: +#premio_1# Golds",
+      "- 🥈 2º lugar: +#premio_2# Golds",
+      "- 🥉 3º lugar: +#premio_3# Golds",
+      "- 🏅 4º lugar: +#premio_4# Golds",
+      "- 🏅 5º lugar: +#premio_5# Golds",
+      "",
+      "🎲 Divirta-se competindo e ganhe Golds extras! 🎉"
+    ],
+    "precisa_gold": [
+      "❌ O sistema Gold precisa estar ativado para usar o EmojiGold!",
+      "Peça para um administrador ativar com #prefixo#modogold"
+    ],
+    "desativado": [
+      "❌ *EMOJIGOLD DESATIVADO* ⏸️ 🛑",
+      "",
+      "O mini-game EmojiGold foi desativado neste grupo.",
+      "Os rankings não serão mais enviados e nenhum desafio de emoji será gerado.",
+      "",
+      "💡 Para reativar o sistema a qualquer momento, use #prefixo#emojigold novamente."
+    ],
+    "lista_topo": [
+      "🔍 *EMOJIS CADASTRADOS* 🔍",
+      "",
+      ""
+    ],
+    "lista_item": [
+      "#numero#. *#palavra#*: #emoji#",
+      ""
+    ],
+    "so_admins": "❌ Apenas administradores!",
+    "so_dono": "❌ Apenas o dono!",
+    "lista_vazia": "❌ Nenhum emoji cadastrado!",
+    "alerta_tirado": "✅ Você foi removido da lista de menções do EmojiGold!",
+    "alerta_nao_estava": "❌ Você não está na lista de menções!",
+    "alerta_posto": [
+      "✅ Você será mencionado nas próximas rodadas de EmojiGold!",
+      "",
+      "Você receberá notificações quando novos desafios de emoji forem enviados!"
+    ],
+    "alerta_ja_estava": "❌ Você já está na lista de menções!",
+    "reset_desligado": [
+      "❌ O EmojiGold precisa estar ativado neste grupo!",
+      "Ative primeiro com o comando emojigold."
+    ],
+    "resetado": [
+      "✅ *Timer do EmojiGold resetado com sucesso!*",
+      "",
+      "📌 Um novo desafio de emoji será enviado automaticamente na próxima mensagem do grupo.",
+      "",
+      "👤 Resetado por: #usuario#"
+    ]
+  },
+  "perfil": {
+    "divida": "#credor# (#total# #emoji_gold#)",
+    "roubo": [
+      "┃ • #ladrao# - #quantidade# #emoji_gold#",
+      "┃ #horas#h #restante# para vingança"
+    ],
+    "restante": "restante",
+    "restantes": "restantes",
+    "atividade": [
+      "┃ #atividade#: #usados#/#max#",
+      "┃ #barra#"
+    ],
+    "minerar": "⛏️ Minerar",
+    "roubar": "💰 Roubar",
+    "apostar": "🎲 Apostar",
+    "cassino": "🎰 Cassino",
+    "aviator": "✈️ Aviator",
+    "roleta": "🎡 Roleta",
+    "double": "🎯 Double",
+    "caixa": "🎁 Caixa Misteriosa",
+    "quiz": [
+      "┃ 🤔 Quiz: #acertos#✓ #erros#✗ (Máx: #max#)",
+      "┃ #barra#"
+    ],
+    "cachaca": "🍺 Cachaça",
+    "caixa_perfil": [
+      "╭─━━━━━━━━━━━━━━━━━─╮",
+      "┃ 🧾 PERFIL ECONÔMICO",
+      "┃ #emoji_bot# Usuário: #usuario#",
+      "╰─━━━━━━━━━━━━━━━━━─╯",
+      "#ler_mais#",
+      "╭─━━━━━ SALDO ━━━━━─╮",
+      "┃ #emoji_gold# Gold: #gold#",
+      "┃ 🏦 Banco: #banco#",
+      "┃ 📊 Posição: ##posicao# no grupo",
+      "┃ 📈 Percentual: #percentual#% do total",
+      "┃ 🛡️ Escudo: #escudo#",
+      "┃ 💸 Dívidas: #dividas#",
+      "╰─━━━━━━━━━━━━━━━━━─╯",
+      "",
+      "╭─━━━ ATIVIDADES ━━━─╮",
+      "#atividades#",
+      "╰─━━━━━━━━━━━━━━━━━─╯#roubadores#"
+    ],
+    "roubadores": [
+      "",
+      "",
+      "╭─━━ ROUBADORES ━━─╮",
+      "┃ 📝 Total: #total# usuários",
+      "#lista#",
+      "┃ 💡 Use: #prefixo#vinganca @usuario",
+      "╰─━━━━━━━━━━━━━━━━━─╯"
+    ],
+    "escudo_ativo": "#emoji_escudo# Ativo",
+    "escudo_desativado": "❌ Desativado",
+    "sem_dividas": "Nenhuma"
+  },
+  "geral": {
+    "pessoa_nao_achada": "❌ Não consegui identificar essa pessoa.",
+    "gold_desligado": [
+      "Este comando só pode ser utilizado quando o sistema gold está ativado.",
+      "Peça para um administrador ativar com #prefixo#modogold"
+    ]
+  },
+  "conquistas_lista": {
+    "topo": [
+      "╭━━━━━━━━━━━━━━━━━━━╮",
+      "┃ 🏆 𝐂𝐎𝐍𝐐𝐔𝐈𝐒𝐓𝐀𝐒 🏆",
+      "╰━━━━━━━━━━━━━━━━━━━╯",
+      "",
+      "💡 *Como Desbloquear*",
+      ""
+    ],
+    "acertos": "#quantos# acertos totais",
+    "sequencia20": "Streak de 20 acertos",
+    "cinco_no_dia": "5 acertos no mesmo dia",
+    "dez_noturnos": "10 acertos noturnos",
+    "item": [
+      "",
+      "#emoji# *#nome#*",
+      "   📌 #como#",
+      "   💰 Recompensa: #gold# gold",
+      ""
+    ]
+  },
+  "streak": {
+    "topo": [
+      "╭━━━━━━━━━━━━━━━━╮",
+      "┃ 🔥 𝐌𝐈𝐍𝐇𝐀 𝐒𝐓𝐑𝐄𝐀𝐊 🔥",
+      "╰━━━━━━━━━━━━━━━━╯",
+      "",
+      "👤 *Jogador:* #jogador#",
+      "",
+      "📊 *ESTATÍSTICAS*",
+      "🔥 Streak Atual: *#atual#*",
+      "⭐ Melhor Streak: *#melhor#*",
+      "✅ Total de Acertos: *#acertos#*",
+      "🌙 Acertos Noturnos: *#noturnos#*",
+      "",
+      "🏆 *CONQUISTAS DESBLOQUEADAS*",
+      ""
+    ],
+    "nenhuma": [
+      "",
+      "❌ Nenhuma conquista desbloqueada ainda",
+      "💡 Continue jogando para desbloquear!"
+    ],
+    "conquista": [
+      "",
+      "#emoji# *#nome#*"
+    ],
+    "total": [
+      "",
+      "",
+      "✨ Total: *#tem#/#todas#*"
+    ],
+    "top_topo": [
+      "╭━━━━━━━━━━━━━━━━━╮",
+      "┃ 🔥 𝐑𝐀𝐍𝐊𝐈𝐍𝐆 𝐒𝐓𝐑𝐄𝐀𝐊 🔥",
+      "╰━━━━━━━━━━━━━━━━━╯",
+      "",
+      "🏆 *TOP 10 MAIORES STREAKS*",
+      "",
+      ""
+    ],
+    "top_fogo": " 🔥",
+    "top_linha": [
+      "#posicao# #usuario##fogo#",
+      "   📊 Melhor: *#melhor#* | Atual: *#atual#*",
+      "",
+      ""
+    ],
+    "top_fim": [
+      "",
+      "💡 Use *meu_streak* para ver suas estatísticas"
+    ],
+    "top_vazio": [
+      "❌ Ainda não há streaks registrados neste grupo!",
+      "",
+      "💡 Comece a jogar EmojiGold para aparecer aqui!"
+    ]
+  },
+  "loja": {
+    "item_cachaca": "Cachaça",
+    "item_minerar": "Recarga Minerar",
+    "item_roubar": "Recarga Roubar",
+    "item_aviator": "Recarga Aviator",
+    "item_roleta": "Recarga Roleta",
+    "item_escudo": "Escudo",
+    "ja_tem_cachaca": "🥃 Você já tem o máximo de #max# cachaças!",
+    "ja_tem_chances": "#emoji# Você já tem todas as chances!",
+    "ja_tem_roleta": "🎡 Você já tem sua chance!",
+    "ja_tem_escudo": "🛡️ Você já tem um escudo ativo!",
+    "limite_1": "❌ Limite de 1 compra/dia atingido!",
+    "limite": "❌ Limite de #vezes# compras/dia atingido!",
+    "sem_saldo": "❌ Saldo insuficiente! Precisa de #preco# #emoji_gold#",
+    "cargo": [
+      "💼 *SEU CARGO*",
+      "",
+      "#emoji# Cargo: *#cargo#*",
+      "💵 Salário: #salario#g/dia"
+    ],
+    "cargo_bonus": " (+#bonus#% = #com_bonus#g)",
+    "cargo_dias": [
+      "",
+      "📅 Dias trabalhados: #dias#",
+      "🔥 Dias consecutivos: #consecutivos#",
+      ""
+    ],
+    "cargo_proximo": [
+      "",
+      "📈 Próximo: #emoji# #cargo#",
+      "⏳ Faltam: #faltam# dias"
+    ],
+    "cargo_fim": [
+      "",
+      "",
+      "✨ *Seu salário é automático!*",
+      "Receba na sua 1ª mensagem do dia."
+    ],
+    "tela_principal": [
+      "╭━━━⊱「 🏪 LOJA 」⊰━━━╮",
+      "┃",
+      "┃ 💰 Gold: #saldo# #emoji_gold#",
+      "┃",
+      "┃ ══════════════════",
+      "┃",
+      "┃ 🪙 *SEÇÃO GOLD*",
+      "┃ 1 - Recargas 🔄",
+      "┃ 2 - Proteção 🛡️",
+      "┃ 3 - Trabalho 💼",
+      "┃ 4 - Investimento 📈",
+      "┃",
+      "┃ 0 - Sair",
+      "┃",
+      "╰━━━⊱「 𝐋𝐎𝐉𝐀 」⊰━━━╯",
+      "",
+      "Digite uma opção:"
+    ],
+    "tela_recargas": [
+      "╭━━━⊱「 🔄 RECARGAS 」⊰━━━╮",
+      "┃",
+      "┃ 💰 Saldo: #saldo# #emoji_gold#",
+      "┃",
+      "┃ 1 - Cachaça 🥃 (#preco_cachaca#g)",
+      "┃ 2 - Minerar ⛏️ (#preco_minerar#g)",
+      "┃ 3 - Roubar 🥷 (#preco_roubar#g)",
+      "┃ 4 - Aviator ✈️ (#preco_aviator#g)",
+      "┃ 5 - Roleta 🎡 (#preco_roleta#g)",
+      "┃",
+      "┃ 0 - Voltar",
+      "┃",
+      "╰━━━⊱「 𝐑𝐄𝐂𝐀𝐑𝐆𝐀𝐒 」⊰━━━╯",
+      "",
+      "Digite uma opção:"
+    ],
+    "tela_protecao": [
+      "╭━━━⊱「 🛡️ PROTEÇÃO 」⊰━━━╮",
+      "┃",
+      "┃ 💰 Saldo: #saldo# #emoji_gold#",
+      "┃ 🛡️ Escudo: #escudo#",
+      "┃",
+      "┃ 1 - Comprar Escudo (#preco#g)",
+      "┃ • Proteção por 12 horas",
+      "┃",
+      "┃ 0 - Voltar",
+      "┃",
+      "╰━━━⊱「 𝐏𝐑𝐎𝐓𝐄ÇÃ𝐎 」⊰━━━╯",
+      "",
+      "Digite uma opção:"
+    ],
+    "escudo_ativo": "Ativo ✅",
+    "escudo_inativo": "Inativo ❌",
+    "trabalho_topo": [
+      "╭━━━⊱「 💼 TRABALHO 」⊰━━━╮",
+      "┃",
+      "┃ 💰 Saldo: #saldo# #emoji_gold#",
+      "┃",
+      "┃ #emoji# Cargo: *#cargo#*",
+      "┃ 💵 Salário: #salario#g/dia"
+    ],
+    "trabalho_bonus": [
+      " (+#bonus#%)",
+      "┃ 💰 Com bônus: *#com_bonus#g/dia*"
+    ],
+    "trabalho_meio": [
+      "",
+      "┃ 📅 Dias trabalhados: #dias#",
+      "┃ 🔥 Dias consecutivos: #consecutivos#",
+      "┃ 📋 Status: #status#",
+      "┃",
+      "┃ ✨ *AUTOMÁTICO!* Seu salário é",
+      "┃ creditado na 1ª mensagem do dia!",
+      "┃",
+      "┃ ⚠️ Se faltar 1 dia, você volta ao",
+      "┃ início do cargo atual!",
+      "┃",
+      "┃ ═══ CARGOS ═══",
+      ""
+    ],
+    "status_recebido": "✅ Recebido hoje",
+    "status_aguardando": "⏳ Aguardando 1ª msg",
+    "trabalho_cargo": [
+      "┃ #marca# #emoji# #cargo# (#dias#d) = #salario#g",
+      ""
+    ],
+    "trabalho_proximo": [
+      "┃ 📈 Próximo: #emoji# #cargo#",
+      "┃ ⏳ Faltam: #faltam# dias",
+      "┃",
+      ""
+    ],
+    "trabalho_fim": [
+      "┃ 0 - Voltar",
+      "┃",
+      "╰━━━⊱「 𝐓𝐑𝐀𝐁𝐀𝐋𝐇𝐎 」⊰━━━╯",
+      "",
+      "Digite uma opção:"
+    ],
+    "investimento_topo": [
+      "╭━━━⊱「 📈 INVESTIMENTO 」⊰━━━╮",
+      "┃",
+      "┃ 💰 Saldo: #saldo# #emoji_gold#",
+      "┃ 📊 Investido: #investido# gold",
+      ""
+    ],
+    "investimento_rendimento": [
+      "┃ 💵 Rend. estimado: #min#-#max#g/dia",
+      "┃ 📋 Status: #status#",
+      ""
+    ],
+    "investimento_como": [
+      "┃",
+      "┃ ═══ COMO FUNCIONA ═══",
+      "┃ • Invista seu gold",
+      "┃ • Ganhe 2-5% ao dia",
+      "┃ • ✨ *AUTOMÁTICO!* Rendimento",
+      "┃   creditado na 1ª msg do dia!",
+      "┃ • Taxa de saque: 5%",
+      ""
+    ],
+    "investimento_saque": [
+      "┃",
+      "┃ ═══ SE SACAR AGORA ═══",
+      "┃ 💸 Taxa: #taxa#g",
+      "┃ 💵 Recebe: #recebe#g",
+      ""
+    ],
+    "investimento_fim": [
+      "┃",
+      "┃ Espaço disponível: #espaco#g",
+      "┃",
+      "┃ 1 - Depositar gold",
+      "┃ 2 - Sacar investimento",
+      "┃ 0 - Voltar",
+      "┃",
+      "╰━━━⊱「 𝐈𝐍𝐕𝐄𝐒𝐓 」⊰━━━╯",
+      "",
+      "Digite uma opção:"
+    ],
+    "pergunta_deposito": [
+      "📈 *INVESTIMENTO*",
+      "",
+      "Digite o valor que deseja investir:",
+      "(Mínimo: 100 | Máximo: 50.000)",
+      "",
+      "Digite 0 para cancelar"
+    ],
+    "pergunta_saque": [
+      "📈 *CONFIRMAR SAQUE*",
+      "",
+      "💰 Investido: #investido# gold",
+      "📉 Taxa: 5%",
+      "💵 Receberá: #recebe# gold",
+      "",
+      "⚠️ Perderá #taxa#g de taxa!",
+      "",
+      "Digite *sim* para confirmar ou *0* para cancelar:"
+    ],
+    "fechada": "0",
+    "comprando_cachaca": "1",
+    "comprando_minerar": "2",
+    "comprando_roubar": "3",
+    "comprando_aviator": "4",
+    "comprando_roleta": "5",
+    "comprando_escudo": "1",
+    "confirmar_deposito": [
+      "📈 *CONFIRMAR INVESTIMENTO*",
+      "",
+      "Valor: #digitado# gold",
+      "",
+      "1 - Confirmar",
+      "2 - Cancelar"
+    ],
+    "confirmar_digitado": [
+      "Você digitou: \"#digitado#\"",
+      "",
+      "*1* - Confirmar",
+      "*2* - Cancelar"
+    ],
+    "comprado": "#emoji# *#item#* comprado com sucesso!",
+    "investir_uso": [
+      "📈 *INVESTIMENTO*",
+      "",
+      "Uso: #prefixo#loja investir [valor]",
+      "Exemplo: #prefixo#loja investir 500",
+      "",
+      "Mínimo: #minimo# gold",
+      "Máximo total: #maximo# gold",
+      "Rendimento: 2-5% ao dia (na primeira msg)"
+    ],
+    "investido": [
+      "📈 *INVESTIMENTO REALIZADO!*",
+      "",
+      "💰 Valor depositado: #valor# gold",
+      "📊 Total investido: #total# gold",
+      "💵 Rendimento: 2-5% ao dia",
+      "",
+      "*O rendimento é creditado automaticamente na sua primeira mensagem do dia!*"
+    ],
+    "investir_minimo": "❌ Investimento mínimo é #minimo# gold!",
+    "investir_sem_saldo": "❌ Saldo insuficiente! Você tem #saldo# gold.",
+    "investir_limite": [
+      "❌ Limite total de investimento é #maximo# gold!",
+      "Você já tem #investido# investidos."
+    ],
+    "extrato_vazio": [
+      "📈 *INVESTIMENTO*",
+      "",
+      "Você não tem investimento ativo!",
+      "",
+      "Use: #prefixo#loja investir [valor]",
+      "Mínimo: 100g | Máximo: 50.000g",
+      "",
+      "✨ O rendimento de 2-5% ao dia é",
+      "automático na sua 1ª msg do dia!"
+    ],
+    "extrato": [
+      "📈 *SEU INVESTIMENTO*",
+      "",
+      "💰 Investido: #investido# gold",
+      "📊 Rendimento: #min#-#max#g/dia",
+      "",
+      "✨ *Rendimento automático!*",
+      "Receba na sua 1ª mensagem do dia."
+    ],
+    "sem_investimento": "❌ Você não tem investimento para sacar!",
+    "confirmar_saque": [
+      "📈 *CONFIRMAR SAQUE*",
+      "",
+      "💰 Investimento: #investido# gold",
+      "📉 Taxa de saque: #taxa#%",
+      "💵 Você receberá: *#recebe# gold*",
+      "",
+      "⚠️ *ATENÇÃO:* Você perderá #perde#g de taxa!",
+      "",
+      "✅ Para confirmar, digite:",
+      "*#prefixo#loja sacar confirmar*"
+    ],
+    "saque_feito": [
+      "📈 *SAQUE REALIZADO!*",
+      "",
+      "💰 Investimento: #investido# gold",
+      "📉 Taxa de saque: #taxa#%",
+      "💵 Valor recebido: *#recebido# gold*",
+      "",
+      "Novo saldo: #saldo# #emoji_gold#"
+    ]
+  },
+  "cargos": {
+    "estagiario": "Estagiário",
+    "assistente": "Assistente",
+    "junior": "Júnior",
+    "pleno": "Pleno",
+    "senior": "Sênior",
+    "especialista": "Especialista",
+    "gerente": "Gerente",
+    "diretor": "Diretor",
+    "ceo": "CEO"
+  },
+  "addcmdgold": {
+    "remover_exemplo": "Exemplo: #prefixo##cmd# play",
+    "nao_esta": "Este comando não se encontra na lista gold, então não é possível eu remover algo inexistente.",
+    "removido": "Comando -> #nome# tirado com sucesso da lista de comandos golds.",
+    "falta_comando": "comando",
+    "falta_gold": "gold",
+    "uso": "Faltando o(a) #falta#, Exemplo: #prefixo##cmd# play/3 *Este exemplo ele adicionará o comando play como um comando gold, que após ativar o sistema gold (#prefixo#modogold), só poderá ser usado consumindo gold do usuário que usar o comando, se não tiver gold, o usuário não terá como usar o comando play.",
+    "desconhecido": "❌ Não conheço o comando *#digitado#*. Confira o nome no #prefixo#menu.",
+    "ja_esta": "Este comando, já encontra incluso na lista gold.",
+    "adicionado": "Comando -> #nome# adicionado com sucesso na lista de comandos golds, que só vão ser executado com consumo gold, após usuários executar o comando."
+  },
+  "addgold": {
+    "marque": [
+      "❌ Você deve marcar a mensagem do usuário com #cmd# /100 ou #cmd# @usuário/100.",
+      "Exemplo: #cmd# @usuário/100"
+    ],
+    "formato": [
+      "❌ Formato incorreto. Existem 2 formas:",
+      "1. #cmd# /100 (marcando mensagem)",
+      "2. #cmd# @usuário/100"
+    ],
+    "valor_invalido": "❌ O valor deve ser um número positivo. Exemplo: #cmd# @usuário/100",
+    "saldo_menor": "❌ O usuário possui apenas #saldo# #emoji_gold#, não é possível remover #valor# #emoji_gold#.",
+    "adicionado": [
+      "╭━━━ 💰 GOLD ADICIONADO 💰 ━━━╮",
+      "┃",
+      "┃ ✅ OPERAÇÃO CONCLUÍDA!",
+      "┃",
+      "┃ 👤 Usuário: #usuario#",
+      "┃ 💵 Recebeu: +#valor# #emoji_gold#",
+      "┃",
+      "┃ 💰 Novo saldo: #saldo# #emoji_gold#",
+      "┃ 👑 Ação realizada pelo dono",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "removido": [
+      "╭━━━ 💰 GOLD REMOVIDO 💰 ━━━╮",
+      "┃",
+      "┃ ✅ OPERAÇÃO CONCLUÍDA!",
+      "┃",
+      "┃ 👤 Usuário: #usuario#",
+      "┃ 💸 Perdeu: -#valor# #emoji_gold#",
+      "┃",
+      "┃ 💰 Novo saldo: #saldo# #emoji_gold#",
+      "┃ 👑 Ação realizada pelo dono",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "daily": {
+    "caixa": [
+      "┌──────────────────⊷",
+      "│ 𖣘⃟ DAILY REWARD 𖣘⃟",
+      "│ ⋆ Recompensa Diária ⋆",
+      "├──────────────────⊷",
+      "│ #bot# ",
+      "├──────────────────⊷",
+      "│ 👤 Usuário: #usuario#",
+      "│ 💰 Gold Recebido: #ganho# #emoji_gold#",
+      "│ 💎 Total Gold: #antes# ➜ #depois# #emoji_gold#",
+      "│ 🔥 Bônus Streak: #bonus#%",
+      "│ 📅 Streak: #sequencia# dias",
+      "├───────────────────⊷",
+      "│ 𖣘⃟ Volte amanhã para mais!",
+      "└───────────────────⊷"
+    ],
+    "ja_resgatou": [
+      "⏰ Você já resgatou todas as recompensas disponíveis hoje!",
+      "",
+      "Volte amanhã para mais recompensas."
+    ]
+  },
+  "banco": {
+    "saldo": [
+      "〔👤〕- Gold atual: #carteira# golds",
+      "> 〔🏫〕- Banco: #banco# golds"
+    ],
+    "carteira_vazia": "❌ Você não tem gold na carteira para depositar.",
+    "so_tem": "❌ Você só tem #tem# #emoji_gold# na carteira.",
+    "cheio": "❌ Seu banco está cheio.",
+    "cabe": "❌ No seu banco só cabem mais #cabe# #emoji_gold#.",
+    "depositar_uso": [
+      "❌ Diga quanto quer depositar.",
+      "Exemplo: #prefixo#depositargold 500 ou #prefixo#depositargold tudo"
+    ],
+    "saque": [
+      "╭━━━ 🏦 BANCO GOLD 🏦 ━━━╮",
+      "┃",
+      "┃ ✅ SAQUE REALIZADO!",
+      "┃",
+      "┃ 📤 Sacado: #sacado# #emoji_gold#",
+      "┃ 💰 Carteira: #carteira# #emoji_gold#",
+      "┃ 🏦 Banco: #banco# #emoji_gold#",
+      "┃",
+      "┃ 📏 Limite por saque: #limite# #emoji_gold#",
+      "┃ ⚠️ Na carteira, o gold pode",
+      "┃ ser roubado.",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "banco_vazio": "❌ Seu banco está vazio. Para guardar gold, use #prefixo#depositargold.",
+    "so_tem_no_banco": "❌ Você só tem #tem# #emoji_gold# no banco.",
+    "limite": "❌ O limite por saque é #limite# #emoji_gold#.",
+    "carteira_cheia": "❌ Sua carteira está cheia.",
+    "carteira_cabe": "❌ Na sua carteira só cabem mais #cabe# #emoji_gold#.",
+    "sacar_uso": [
+      "❌ Diga quanto quer sacar.",
+      "Exemplo: #prefixo#sacargold 500 ou #prefixo#sacargold tudo"
+    ]
+  },
+  "doar": {
+    "marque": [
+      "❌ Você deve marcar a mensagem do usuário com doargold /10 ou doargold @usuário/10.",
+      "Exemplo: doargold @usuário/100"
+    ],
+    "si_mesmo": "❌ Você não pode doar Golds para si mesmo.",
+    "pro_bot": "❌ Não pode doar para mim, eu já tenho gold infinito! 🤖",
+    "formato": "❌ Formato incorreto. Use: doargold @usuário/100 ou doargold /100 (marcando a mensagem).",
+    "valor_invalido": "❌ A quantidade deve ser um número positivo. Exemplo: doargold @usuário/100",
+    "sem_saldo": "❌ Você não tem #valor# #emoji_gold# para doar. Seu saldo atual: #saldo# #emoji_gold#",
+    "falhou": "❌ Não foi possível realizar a doação. Tente novamente.",
+    "feita": [
+      "╭━━━ 💝 DOAÇÃO GOLD 💝 ━━━╮",
+      "┃",
+      "┃ ✅ DOAÇÃO REALIZADA!",
+      "┃",
+      "┃ De: #de#",
+      "┃ Para: #para#",
+      "┃ Valor: #valor# #emoji_gold#",
+      "┃",
+      "┃ 💰 Seu saldo atual: #meu# #emoji_gold#",
+      "┃ 💰 Saldo do receptor: #dele# #emoji_gold#",
+      "┃",
+      "┃ 👏 Parabéns pela sua generosidade!",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "minerar": {
+    "sem_chances": "❌ Você já usou todas as #chances# chances de mineração hoje! Volte amanhã.",
+    "rico": [
+      "┃ 💎 VEIO RICO ENCONTRADO! 💎",
+      "┃",
+      "┃ #usuario# encontrou um veio",
+      "┃ rico de gold e minerou #valor# #emoji_gold#!"
+    ],
+    "comum": [
+      "┃ ✅ MINERAÇÃO BEM-SUCEDIDA!",
+      "┃",
+      "┃ #usuario# minerou com",
+      "┃ sucesso #valor# #emoji_gold#!"
+    ],
+    "nada": [
+      "┃ ❌ MINERAÇÃO SEM SUCESSO",
+      "┃",
+      "┃ #usuario# não encontrou",
+      "┃ nenhum gold nessa mineração."
+    ],
+    "caixa": [
+      "╭━━━ ⛏️ MINERAÇÃO ⛏️ ━━━╮",
+      "┃",
+      "#miolo#",
+      "┃",
+      "┃ 💰 Saldo atual: #saldo# #emoji_gold#",
+      "┃ 🔄 Minerações restantes: #restantes#/#chances#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "modogold": {
+    "uso": "Use *#prefixo##cmd# on* pra ligar ou *#prefixo##cmd# off* pra desligar.",
+    "nome": "MODO GOLD",
+    "ligado": [
+      "",
+      "",
+      "#emoji_gold# Cada pessoa ganha gold na primeira mensagem do dia.",
+      "💡 Os comandos estão no *#prefixo#menu gold*, no *#prefixo#menu brincadeiras* e no *#prefixo#menu emojigold*."
+    ]
+  },
+  "rankgold": {
+    "vazio": "❌ Não há usuários ativos registrados no ranking.",
+    "topo": [
+      "💰 RANKING DE GOLD DO GRUPO 💰",
+      "#ler_mais#",
+      "📊 Total em circulação: #total# #emoji_gold#",
+      "",
+      ""
+    ],
+    "posicao": [
+      "╭━━━━ #posto# POSIÇÃO #posto# ━━━━╮",
+      "┃",
+      "┃ 👤 #usuario#",
+      "┃",
+      "┃ 💰 Saldo: #saldo# #emoji_gold#",
+      "┃ 📊 Percentual: #percentual#% do total",
+      "┃ 🔄 Roubos hoje: #roubos#/#chances#",
+      "┃ 🚨 Vezes roubado: #roubado#",
+      "┃",
+      "╰━━━━━━━━━━━━━━━━━━━╯",
+      ""
+    ],
+    "sua_posicao": [
+      "",
+      "",
+      "👤 Sua posição: ##posicao# com #saldo# #emoji_gold#"
+    ]
+  },
+  "sorteio": {
+    "so_numeros": "❌ Digite apenas números para o valor do sorteio.",
+    "valor_zero": "❌ O valor do sorteio deve ser maior que zero.",
+    "ninguem": "❌ Não há usuários elegíveis para o sorteio.",
+    "realizando": "🎲 Realizando sorteio de #valor# #emoji_gold#...",
+    "girando": "🎮 Girando a roleta de sorteio...",
+    "vencedor": [
+      "╭━━━ 🎉 SORTEIO GOLD 🎉 ━━━╮",
+      "┃",
+      "┃ 🏆 VENCEDOR DO SORTEIO!",
+      "┃",
+      "┃ 👤 Participante: #vencedor#",
+      "┃ 💰 Prêmio: #valor# #emoji_gold#",
+      "┃",
+      "┃ 🎊 Parabéns ao ganhador! 🎊",
+      "┃ 💼 Novo saldo: #saldo# #emoji_gold#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "termo": {
+    "sem_tentativas": "_(sem tentativas ainda)_",
+    "cabeca": [
+      "🟩 *TERMO* — palavra do dia",
+      "📅 #data#",
+      ""
+    ],
+    "ja_acertou": [
+      "#mesa#",
+      "✅ Você já acertou hoje! A palavra era *#certa#*.",
+      "",
+      "🔄 Volta amanhã para a próxima."
+    ],
+    "acabaram": [
+      "#mesa#",
+      "❌ Suas #tentativas# tentativas de hoje acabaram. A palavra era *#certa#*.",
+      "",
+      "🔄 Volta amanhã para a próxima."
+    ],
+    "como_jogar": [
+      "#mesa#",
+      "🎯 *Como jogar*",
+      "• Digite `#prefixo#termo <palavra>` com uma palavra de #letras# letras",
+      "• 🟩 certa no lugar certo · 🟨 certa no lugar errado · ⬛ não existe",
+      "• #restantes# tentativa(s) restante(s) hoje",
+      "• Acerto rápido paga mais: #premio_primeira# gold na 1ª, #premio_ultima# na #tentativas#ª"
+    ],
+    "tamanho": "❌ O palpite precisa ter *#letras# letras*. Você mandou *#tamanho#* (`#eco#`).",
+    "repetido": "🔁 Você já tentou *#palpite#* hoje. Gasta outra palavra.",
+    "acertou": [
+      "#mesa#",
+      "🎉 *ACERTOU* em #usadas#/#tentativas#!",
+      "💰 +#gold# gold"
+    ],
+    "acabou": [
+      "#mesa#",
+      "❌ Acabaram suas tentativas. A palavra era *#certa#*.",
+      "🔄 Volta amanhã."
+    ],
+    "segue": [
+      "#mesa#",
+      "🔢 #restantes# tentativa(s) restante(s)."
+    ]
+  },
+  "rank_emojigold": {
+    "linha_premiado": [
+      "#medalha# #usuario#",
+      "  ├─ 📊 #valor# #unidade#",
+      "  └─ 💰 #gold#",
+      "",
+      ""
+    ],
+    "linha": [
+      "#posicao#º #usuario# • #valor# pts • 💰 #gold#",
+      ""
+    ],
+    "dia_vazio": [
+      "╔═══════════════════╗",
+      "║ 🏆 RANKING DIÁRIO",
+      "╚═══════════════════╝",
+      "",
+      "❌ Nenhum jogador pontuou hoje!",
+      ""
+    ],
+    "dia": [
+      "╔═══════════════════╗",
+      "║ 🏆 RANKING DIÁRIO",
+      "║   📅 #data#",
+      "╚═══════════════════╝",
+      "",
+      "#linhas#╭──────────────────╮",
+      "│ 🎁 Premiação #hora#h",
+      "│ 1° +#premio_1#",
+      "│ 2° +#premio_2#",
+      "│ 3° +#premio_3#",
+      "│ 4° +#premio_4#",
+      "│ 5° +#premio_5#",
+      "╰──────────────────╯",
+      ""
+    ],
+    "unidade_dia": "pontos",
+    "mes_vazio": [
+      "╔═══════════════════╗",
+      "║ 🏆 RANKING MENSAL",
+      "╚═══════════════════╝",
+      "",
+      "❌ Nenhum jogador pontuou este mês!",
+      ""
+    ],
+    "mes": [
+      "╔═══════════════════╗",
+      "║ 🏆 RANKING MENSAL",
+      "║   📅 #mes#",
+      "╚═══════════════════╝",
+      "",
+      "#linhas#"
+    ],
+    "unidade_mes": "pts (mês)",
+    "proximos": [
+      "╭──────────────────╮",
+      "│ ⏰ Próximos",
+      "├──────────────────┤",
+      "│ 🎯 Emoji: #emoji#",
+      "│ 📅 Diário: #diario#",
+      "│ 📆 Mensal: #mensal#",
+      "╰──────────────────╯",
+      "",
+      "💡 #prefixo#mencgold notifica"
+    ]
+  },
+  "rank_jogos": {
+    "topo": [
+      "🏆 *RANKING EMOJI GOLD* 🏆",
+      "",
+      ""
+    ],
+    "linha": [
+      "#medalha# #usuario#",
+      "   📊 #pontos# pontos | #gold# #emoji_gold#",
+      "",
+      ""
+    ],
+    "sua_posicao": [
+      "📍 *Sua posição:* #posicao#º lugar",
+      ""
+    ],
+    "seus_dados": [
+      "💰 *Seus dados:*",
+      ""
+    ],
+    "fim": [
+      "📊 #pontos# pontos | #gold# #emoji_gold#",
+      "",
+      "🎮 *Jogue EmojiGold para subir no ranking!*"
+    ],
+    "vazio": [
+      "🏆 *RANKING DE GOLD* 🏆",
+      "",
+      "📊 Ainda não há ranking de jogadores neste grupo.",
+      "💡 Jogue alguns jogos para aparecer aqui!",
+      "",
+      "🎮 *Jogos disponíveis:*",
+      "• #prefixo#sequencia - Sequências matemáticas",
+      "• #prefixo#combine - Combine emojis",
+      "• #prefixo#caixa - Teste sua sorte"
+    ]
+  },
+  "status_emoji": {
+    "sem_desafio": [
+      "🚫 *NENHUM EMOJI ATIVO* 🚫",
+      "",
+      "📊 *Status:* Aguardando próximo desafio",
+      "⏰ *Próximo emoji em:* #proximo#",
+      "🎯 *Timeout configurado:* #intervalo# minutos",
+      "",
+      "💡 *Como funciona:*",
+      "• Bot mostra o nome do emoji",
+      "• Você envia o emoji correto",
+      "• Prêmio: #gold# Gold + #pontos# pontos",
+      "",
+      "🎮 Aguarde o timeout atual!"
+    ],
+    "dica": [
+      "💡 *Dica:* Já foram #erros# tentativas erradas!",
+      ""
+    ],
+    "revela": [
+      "🆘 *Emoji correto:* #emoji#",
+      ""
+    ],
+    "desafio": [
+      "🎯 *EMOJI ATIVO* 🎯",
+      "",
+      "🔍 *Encontre o emoji para:* *#palavra#*",
+      "",
+      "⏰ *Tempo:*",
+      "⌚ *Ativo há:* #ativo_ha#",
+      "⏳ *Expira em:* #expira#",
+      "",
+      "📈 *Estatísticas:*",
+      "❌ *Tentativas erradas:* #erros#",
+      "🎁 *Prêmio:* #gold# Gold + #pontos# pontos",
+      "",
+      "#dica#🎮 *Como jogar:*",
+      "• Envie apenas o emoji correto",
+      "• Primeira resposta correta ganha!",
+      "• Use `#comando# reset` para novo desafio (admins)"
+    ],
+    "so_admins": "❌ Apenas administradores podem forçar novo desafio!",
+    "erro_forcar": "❌ Erro ao forçar novo desafio!"
+  },
+  "apostar": {
+    "sem_valor": [
+      "❌ Você precisa informar um valor para apostar!",
+      "Exemplo: #prefixo#apostar 50"
+    ],
+    "valor_invalido": [
+      "❌ O valor da aposta deve ser um número positivo!",
+      "Exemplo: #prefixo#apostar 50"
+    ],
+    "sem_chances": "❌ Você já apostou #usadas#/#chances# vezes hoje! Volte amanhã.",
+    "sem_saldo": "❌ Você não tem Gold suficiente para esta aposta. Seu saldo: #saldo# Golds.",
+    "minimo": "❌ O valor mínimo para apostar é #minimo# Golds.",
+    "maximo": "❌ O valor máximo para apostar é #maximo# Golds.",
+    "perdeu": [
+      "┃ #emoji_perdeu# RESULTADO: PERDEU!",
+      "┃",
+      "┃ Você perdeu #valor# Golds na aposta.",
+      "┃ Mais sorte na próxima vez!"
+    ],
+    "ganhou": [
+      "┃ #emoji_ganhou# RESULTADO: GANHOU!",
+      "┃",
+      "┃ Parabéns! Você ganhou #ganho# Golds",
+      "┃ (#retorno#% de retorno)!"
+    ],
+    "misto": [
+      "┃ #emoji_ganhou##emoji_perdeu# RESULTADO: MISTO!",
+      "┃",
+      "┃ Você perdeu metade da sua aposta:",
+      "┃ #metade# Golds."
+    ],
+    "neutro": [
+      "┃ 😐 RESULTADO: NEUTRO",
+      "┃",
+      "┃ Você nem ganhou nem perdeu.",
+      "┃ Pelo menos manteve seus #valor# Golds."
+    ],
+    "caixa": [
+      "╭━━━ 🎲 APOSTA GOLD 🎲 ━━━╮",
+      "┃",
+      "#miolo#",
+      "┃",
+      "┃ 💰 Saldo atual: #saldo# Golds",
+      "┃ 🎮 Apostas restantes: #restantes#/#chances#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "aviator": {
+    "uso": [
+      "❌ Por favor, forneça uma quantidade válida para apostar no Aviator.",
+      "Exemplo: #prefixo#aviator 100"
+    ],
+    "sem_chances": "❌ Você já jogou #usadas#/#chances# vezes no Aviator hoje! Volte amanhã.",
+    "minimo": "❌ A aposta mínima é de #minimo# golds.",
+    "maximo": "❌ A aposta máxima é de #maximo# golds.",
+    "sem_saldo": "❌ Você não tem golds suficientes para essa aposta. Saldo atual: #saldo# golds.",
+    "decolando": "🚀 O avião está decolando... Vamos ver quão alto ele vai!",
+    "caiu": [
+      "┃ 💥 O avião caiu! 💥",
+      "┃",
+      "┃ Multiplicador: 0.0x",
+      "┃ Apostado: #aposta# golds",
+      "┃ Resultado: Perdeu #aposta# golds"
+    ],
+    "voou": [
+      "┃ 🛫 O avião voou alto! 🛫",
+      "┃",
+      "┃ Multiplicador: #vezes#x",
+      "┃ Apostado: #aposta# golds",
+      "┃ Ganhos: +#ganhos# golds"
+    ],
+    "caixa": [
+      "╭━━━ ✈️ AVIATOR GOLD ✈️ ━━━╮",
+      "┃",
+      "#miolo#",
+      "┃",
+      "┃ 💰 Saldo atual: #saldo# golds",
+      "┃ 🎮 Jogadas restantes: #restantes#/#chances#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "cachaca": {
+    "marque": "❌ Você deve marcar a mensagem do usuário com #prefixo#cachaca ou #prefixo#cachaca @usuario",
+    "si_mesmo": "❌ Não pode enviar cachaça para você mesmo, cabeção! 🤦‍♂️",
+    "pro_bot": "❌ Eu não bebo! Sou um bot responsável. 🤖",
+    "sem_cachaca": "❌ Você não tem mais cachaça! Seu limite diário acabou. Volte amanhã para ter mais #chances# cachaças.",
+    "outro_sem_gold": "❌ #emoji_gold# Este usuário não tem nenhum Gold para você embebedar ele.",
+    "eu_sem_gold": "❌ #emoji_gold# Você não tem nenhum Gold para tentar embebedar ele, como vai pegar o uber? 🤡 Ele mora longe.",
+    "escudo": [
+      "🛡️ O usuário está com escudo, e você não conseguiu quebrá-lo. Você não conseguiu nada, sinto muito.",
+      "",
+      "Cachaças restantes: #cachacas#/#chances#"
+    ],
+    "escudo_quebrado": "🛡️ O usuário estava com escudo, mas você conseguiu quebrá-lo! Parabéns!",
+    "enviando": "🥃 Enviando cachaça...",
+    "cristao": [
+      "┃ 🙏 CRISTÃO DETECTED! 🙏",
+      "┃",
+      "┃ Eita, acho que o usuário #alvo# é",
+      "┃ cristão e não quis consumir nenhuma gota 🤷‍♂️",
+      "┃",
+      "┃ Você voltou andando para casa sem nada..."
+    ],
+    "ex_alcoolatra_falido": [
+      "┃ 🙅‍♂️ EX-ALCOÓLATRA ALERT! 🙅‍♂️",
+      "┃",
+      "┃ O usuário #alvo# foi esperto!",
+      "┃",
+      "┃ Ele era um ex-alcoólatra e jogou a",
+      "┃ garrafa em você! Você escapou sem",
+      "┃ perder Gold, pois já estava quase falido."
+    ],
+    "ex_alcoolatra": [
+      "┃ 🙅‍♂️ EX-ALCOÓLATRA ALERT! 🙅‍♂️",
+      "┃",
+      "┃ O usuário #alvo# foi esperto!",
+      "┃",
+      "┃ Ele era um ex-alcoólatra e jogou a",
+      "┃ garrafa em você! Enquanto você corria,",
+      "┃ perdeu #valor# #emoji_gold#"
+    ],
+    "alcoolatra_falido": [
+      "┃ 🍻 ALCOÓLATRA ENCONTRADO! 🍻",
+      "┃",
+      "┃ Eita! O usuário #alvo# curte",
+      "┃ uma cachaça 51 e acertou em cheio!",
+      "┃",
+      "┃ Mas você não conseguiu pegar nenhum",
+      "┃ Gold dele pois já estava quase falido."
+    ],
+    "alcoolatra": [
+      "┃ 🍻 ALCOÓLATRA ENCONTRADO! 🍻",
+      "┃",
+      "┃ Eita! O usuário #alvo# curte ",
+      "┃ uma cachaça 51 e acertou em cheio!",
+      "┃",
+      "┃ Ele consumiu bastante até que derrubou ",
+      "┃ #valor# #emoji_gold#! Parabéns! 🔥 "
+    ],
+    "policia_falido": [
+      "┃ 👮 POLÍCIA NA ÁREA! 👮",
+      "┃",
+      "┃ Eita! Você estava andando com a cachaça e,",
+      "┃ quando foi enviar para #alvo#,",
+      "┃ a polícia passou perto.",
+      "┃",
+      "┃ Por sorte, você estava tão pobre que",
+      "┃ eles te deixaram ir embora."
+    ],
+    "policia": [
+      "┃ 👮 POLÍCIA NA ÁREA! 👮",
+      "┃",
+      "┃ Eita! Você estava andando com a cachaça e,",
+      "┃ quando foi enviar para #alvo#,",
+      "┃ a polícia passou perto e viu que você",
+      "┃ estava prestes a cometer um crime!",
+      "┃",
+      "┃ A polícia pediu #valor# #emoji_gold# como",
+      "┃ gorjeta em troca de não te prender."
+    ],
+    "caixa": [
+      "╭━━━ 🥃 CACHAÇA 🥃 ━━━╮",
+      "┃",
+      "#miolo#",
+      "┃",
+      "┃ 💰 Seu saldo: #saldo# #emoji_gold#",
+      "┃ 🍾 Cachaças restantes: #cachacas#/#chances#",
+      "╰━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "cassino": {
+    "sem_chances": "❌ Você já jogou #usadas#/#chances# vezes no cassino hoje! Volte amanhã.",
+    "sem_saldo": "❌ Você precisa ter pelo menos #entrada# golds para jogar no cassino. Seu saldo atual: #saldo# golds.",
+    "ganhou_titulo": "🎊 PARABÉNS! 🎊",
+    "ganhou": "🎉 VOCÊ GANHOU! #ganho# golds foram adicionados à sua conta.",
+    "perdeu_titulo": "❌ PERDEU! ❌",
+    "perdeu": "😢 Você perdeu #entrada# golds. Tente novamente!",
+    "caixa": [
+      "╭━━━ 🎰 CASSINO GOLD 🎰 ━━━╮",
+      "┃",
+      "┃#c1#|#c2#|#c3#",
+      "┃ ───────────────",
+      "┃#c4#|#c5#|#c6#",
+      "┃ ───────────────",
+      "┃#c7#|#c8#|#c9#",
+      "┃",
+      "┃#titulo#",
+      "┃#frase#",
+      "┃",
+      "┃💰 Saldo atual: #saldo# golds",
+      "┃🎮 Jogadas restantes: #restantes#/#chances#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "double": {
+    "branco": "branco",
+    "vermelho": "vermelho",
+    "preto": "preto",
+    "uso": [
+      "❌ Você deve informar a cor e o valor da aposta.",
+      "",
+      "Cores disponíveis: Vermelho / Preto / Branco",
+      "Exemplo: #prefixo#doublegold vermelho 50"
+    ],
+    "cor_invalida": "❌ Cor inválida! Informe uma das seguintes cores: Vermelho / Preto / Branco",
+    "valor_invalido": "❌ Informe um valor de aposta válido maior que 0.",
+    "maximo": "❌ O limite máximo de aposta é #maximo# golds.",
+    "sem_saldo": "❌ Você não tem gold suficiente para jogar. Seu saldo: #saldo# #emoji_gold#",
+    "sem_chances": "❌ Você já jogou #usadas#/#chances# vezes hoje! Volte amanhã.",
+    "girando": "🎰 Girando a roleta...",
+    "ganhou": [
+      "┃ 🎉 VOCÊ GANHOU! 🎉",
+      "┃",
+      "┃ 🎯 Cor apostada: #apostada#",
+      "┃ 🎲 Resultado: #bola# (#saiu#)",
+      "┃ 💰 Ganho: #ganho# #emoji_gold#",
+      "┃ 💵 Multiplicador: #vezes#x"
+    ],
+    "perdeu": [
+      "┃ 💸 VOCÊ PERDEU! 💸",
+      "┃",
+      "┃ 🎯 Cor apostada: #apostada#",
+      "┃ 🎲 Resultado: #bola# (#saiu#)",
+      "┃ 💸 Perda: #aposta# #emoji_gold#"
+    ],
+    "caixa": [
+      "╭━━━ 🎲 DOUBLE GOLD 🎲 ━━━╮",
+      "┃",
+      "┃ *#roleta#*",
+      "┃",
+      "#miolo#",
+      "┃",
+      "┃ 💰 Saldo atual: #saldo# #emoji_gold#",
+      "┃ 🎮 Jogadas restantes: #restantes#/#chances#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "quiz": {
+    "como_funciona": [
+      "📊 QUIZ NUMÉRICO 📊",
+      "",
+      "Este comando funciona da seguinte forma: é uma brincadeira com números. Eu irei escolher um número entre 0, 1 e 2, e você tentará adivinhar qual é.",
+      "",
+      "Por exemplo: #prefixo##cmd# 0",
+      "",
+      "Se você acertar o número que eu escolhi, você ganhará #premio# Golds. Você pode ganhar até #max# vezes por dia, e o número que você digitou errado na primeira vez pode ser o que você irá acertar na segunda vez. Boa sorte! 😁"
+    ],
+    "numero_invalido": "❌ Você deve escolher um número entre 0, 1 ou 2. Se o número que você escolher for o que eu escolhi, você ganhará #premio# Golds.",
+    "errou_demais": "❌ Você já errou #max# vezes hoje. Só amanhã poderá utilizar este comando novamente, sinto muito.",
+    "acertou_demais": "✅ Você já acertou #max# vezes hoje. Só amanhã você poderá utilizar este comando novamente. Parabéns por seus acertos!",
+    "errou": [
+      "╭━━━ 🔢 QUIZ NUMÉRICO 🔢 ━━━╮",
+      "┃",
+      "┃ ❌ QUE PENA! VOCÊ ERROU!",
+      "┃",
+      "┃ 🎲 Seu palpite: #palpite#",
+      "┃ 🔮 Número correto: #certo#",
+      "┃",
+      "┃ 📊 Tentativas erradas: #erros#/#max#",
+      "┃ 🎯 Tentativas corretas: #acertos#/#max#",
+      "┃",
+      "┃ 💡 Tente novamente!",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ],
+    "acertou": [
+      "╭━━━ 🔢 QUIZ NUMÉRICO 🔢 ━━━╮",
+      "┃",
+      "┃ 🎉 PARABÉNS! VOCÊ ACERTOU! 🎉",
+      "┃",
+      "┃ 🎲 Seu palpite: #palpite#",
+      "┃ 🎯 Número correto: #palpite#",
+      "┃ 💰 Recompensa: +#premio# #emoji_gold#",
+      "┃",
+      "┃ 📊 Tentativas erradas: #erros#/#max#",
+      "┃ 🎯 Tentativas corretas: #acertos#/#max#",
+      "┃",
+      "┃ 💰 Saldo atual: #saldo# #emoji_gold#",
+      "╰━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "roleta": {
+    "ja_girou": "❌ Você já usou a roleta da sorte hoje. Volte amanhã para uma nova chance!",
+    "sem_saldo": "❌ Você precisa ter pelo menos #minimo# golds para usar a roleta da sorte. Seu saldo atual: #saldo# golds.",
+    "ninguem": "❌ Não há outros usuários elegíveis para a roleta. Todos precisam ter algum gold para participar.",
+    "abertura": [
+      "🎯 ROLETA DA SORTE 🎯",
+      "",
+      "Irei girar a roleta e um usuário do sistema gold vai ter o azar ou a sorte. Você (#usuario#) pode ganhar ou perder golds. Girando a roleta em 5 segundos..."
+    ],
+    "girando": "🎲 Roleta girando...",
+    "tensao": "👀 Humm... Quem vai ter sorte ou azar? A tensão aumenta...",
+    "azar": [
+      "┃ 😢 RESULTADO: AZAR! 😢",
+      "┃",
+      "┃ #usuario# teve azar na roleta",
+      "┃ e perdeu #valor# golds para",
+      "┃ #outra#."
+    ],
+    "sorte": [
+      "┃ 🎉 RESULTADO: SORTE! 🎉",
+      "┃",
+      "┃ #usuario# teve sorte na roleta",
+      "┃ e ganhou #valor# golds de",
+      "┃ #outra#."
+    ],
+    "neutro": [
+      "┃ 😐 RESULTADO: NEUTRO 😐",
+      "┃",
+      "┃ #usuario# girou a roleta,",
+      "┃ mas nada aconteceu desta vez.",
+      "┃ Tente novamente amanhã!"
+    ],
+    "caixa": [
+      "╭━━━ 🎡 ROLETA DA SORTE 🎡 ━━━╮",
+      "┃",
+      "#miolo#",
+      "┃",
+      "┃ 💰 Seu saldo atual: #saldo# golds",
+      "┃ 🗓️ Próxima roleta: Amanhã",
+      "╰━━━━━━━━━━━━━━━━━━━━━━━━╯"
+    ]
+  },
+  "transferencia": {
+    "mesma_conta": "Não pode transferir para si mesmo",
+    "valor_invalido": "Valor inválido",
+    "saldo_insuficiente": "Saldo insuficiente",
+    "destino_no_teto": "Limite máximo de gold excedido no destinatário"
+  },
+  "roubar": {
+    "marque": [
+      "❌ Você precisa marcar alguém para roubar!",
+      "Exemplo: #prefixo##cmd# @usuario"
+    ],
+    "si_mesmo": "❌ Você não pode roubar a si mesmo...",
+    "o_bot": "❌ Você não pode me roubar, tenho segurança máxima 😎",
+    "sem_chances": "❌ Você já usou todas as #chances# chances de roubo hoje! Volte amanhã.",
+    "vitima_sem_gold": "❌ Este usuário não tem nenhum Gold para você roubar.",
+    "nao_moveu": "❌ O roubo não pôde ser concluído: #motivo#.",
+    "escudo_quebrado": "#emoji_escudo# O usuário #vitima# estava protegido por um escudo, mas você conseguiu quebrá-lo! Agora ele está vulnerável.",
+    "escudo": "#emoji_escudo# O usuário #vitima# está protegido por um escudo e você não conseguiu quebrá-lo.",
+    "sucesso": [
+      "#emoji_roubo# #ladrao# roubou #valor# Golds de #vitima#! #emoji_ganhou#",
+      "",
+      "A vítima pode usar #prefixo#vinganca para se vingar."
+    ],
+    "pego": "#emoji_perdeu# #ladrao# tentou roubar #vitima# mas falhou! Foi pego e perdeu #valor# Golds para sua vítima.",
+    "fugiu": "#emoji_perdeu# #ladrao# tentou roubar #vitima# mas falhou! Por sorte, conseguiu fugir sem perder nada."
+  },
+  "vinganca": {
+    "marque": [
+      "❌ Você precisa marcar alguém para se vingar!",
+      "Exemplo: #prefixo##cmd# @usuario"
+    ],
+    "ninguem_roubou": "❌ Você não tem ninguém para se vingar. Ninguém roubou você recentemente!",
+    "nao_foi_ele": "❌ Esta pessoa não roubou você recentemente!",
+    "expirou": "❌ O tempo limite para vingança expirou (24 horas)!",
+    "alvo_sem_gold": "❌ Este usuário não tem nenhum Gold para você recuperar.",
+    "nao_moveu": "❌ Não consegui mover o gold agora — nada foi alterado. Tente de novo.",
+    "escudo": "#emoji_escudo# O usuário #ladrao# estava protegido por um escudo. Sua vingança foi poderosa, mas não conseguiu quebrá-lo desta vez!",
+    "sucesso": [
+      "⚔️ VINGANÇA CONCLUÍDA! 💢",
+      "",
+      "👤 #vingador# se vingou de #ladrao#!",
+      "💰 Valor recuperado: #roubado# #emoji_gold#",
+      "🎯 Multiplicador de vingança: #multiplicador#x",
+      ""
+    ],
+    "bonus": [
+      "💥 Bônus conquistado: #bonus# #emoji_gold#",
+      ""
+    ],
+    "total": "💼 Valor total: #valor# #emoji_gold#",
+    "escudo_destruido": [
+      "",
+      "",
+      "#emoji_escudo# Escudo inimigo foi destruído na vingança!"
+    ],
+    "punido": [
+      "#emoji_perdeu# VINGANÇA FALHOU! 💔",
+      "",
+      "#vingador# tentou se vingar de #ladrao#, mas falhou miseravelmente!",
+      "💸 Perdeu #valor# #emoji_gold# no processo.",
+      "🤡 Que vergonha..."
+    ],
+    "escudo_quebrou": [
+      "",
+      "",
+      "#emoji_escudo# Pelo menos conseguiu quebrar o escudo do inimigo!"
+    ],
+    "falhou": [
+      "#emoji_perdeu# VINGANÇA FALHOU! 😅",
+      "",
+      "#vingador# tentou se vingar de #ladrao#, mas não conseguiu.",
+      "🏃‍♂️ Por sorte, conseguiu fugir sem perder nada!"
+    ]
+  },
+  "forca": {
+    "nova": [
+      "╭┈━─═⎈⟬🪢⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🪢 *𝐅𝐎𝐑𝐂𝐀*",
+      "╰┈━─═┈═─━┈◈",
+      "#tabuleiro#",
+      "",
+      "💡 _A primeira letra já veio de dica._",
+      "✍️ _Mande uma letra — ou a palavra toda — aqui no chat._"
+    ],
+    "jogando": [
+      "╭┈━─═⎈⟬🪢⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🪢 *𝐅𝐎𝐑𝐂𝐀*",
+      "╰┈━─═┈═─━┈◈",
+      "#tabuleiro#"
+    ],
+    "acertou": [
+      "╭┈━─═⎈⟬🎉⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🪢 *𝐅𝐎𝐑𝐂𝐀* · 🎉",
+      "╰┈━─═┈═─━┈◈",
+      "#tabuleiro#",
+      "",
+      "✅ Acertou! A palavra era *#palavra#*.",
+      "💰 +#recompensa# #emoji_gold# pra #quem#"
+    ],
+    "fim": [
+      "╭┈━─═⎈⟬💀⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🪢 *𝐅𝐎𝐑𝐂𝐀* · 💀",
+      "╰┈━─═┈═─━┈◈",
+      "#tabuleiro#",
+      "",
+      "💀 Fim de jogo! A palavra era *#palavra#*."
+    ],
+    "repetida": "Essa letra já foi tentada. 👀",
+    "sem_jogo": "Não tem forca rolando. Começa uma com #prefixo#forca 🪢"
+  },
+  "blackjack": {
+    "mesa": [
+      "🃏 *BLACKJACK (21)*",
+      "",
+      "👤 #jogador#",
+      "🫵 Suas cartas: #mao_jogador#  (*#total_jogador#*)",
+      "🤖 Dealer: #carta_dealer#  🂠",
+      "",
+      "💰 Aposta: #aposta# #emoji_gold#",
+      "",
+      "▶️ Manda *pedir* pra outra carta ou *parar* pra ficar."
+    ],
+    "fim": [
+      "🃏 *BLACKJACK (21)*",
+      "",
+      "👤 #jogador#",
+      "🫵 Você: #mao_jogador#  (*#total_jogador#*)",
+      "🤖 Dealer: #mao_dealer#  (*#total_dealer#*)",
+      "",
+      "#resultado#"
+    ],
+    "blackjack": "🃏 *BLACKJACK NATURAL!* Você leva #premio# #emoji_gold#!",
+    "ganhou": "🎉 Você ganhou e leva #premio# #emoji_gold#!",
+    "empate": "🤝 Empate! Seus #aposta# #emoji_gold# voltam.",
+    "perdeu": "😢 Você perdeu os #aposta# #emoji_gold#.",
+    "estourou": "💥 Estourou! Perdeu os #aposta# #emoji_gold#.",
+    "ajuda": [
+      "🃏 *BLACKJACK (21)*",
+      "🎮 Uso: #comando# <valor>",
+      "📝 Exemplo: #comando# 50",
+      "💡 Mínimo: 10 gold"
+    ],
+    "ja_jogando": "🃏 Você já está numa mão de blackjack! Responda *pedir* ou *parar*."
+  },
+  "raspadinha": {
+    "mesa": [
+      "╭┈━─═⎈⟬🎟️⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🎟️ *𝐑𝐀𝐒𝐏𝐀𝐃𝐈𝐍𝐇𝐀* · #preco# #emoji_gold#",
+      "╰┈━─═┈═─━┈◈",
+      "👤 #jogador#",
+      "",
+      "#grade#",
+      "",
+      "🪙 _Mande o número (1-9) pra raspar. 3 iguais = prêmio!_"
+    ],
+    "ganhou": [
+      "╭┈━─═⎈⟬🎉⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🎟️ *𝐑𝐀𝐒𝐏𝐀𝐃𝐈𝐍𝐇𝐀* · 🎉",
+      "╰┈━─═┈═─━┈◈",
+      "👤 #jogador#",
+      "",
+      "#grade#",
+      "",
+      "🎉 Trinca de #simbolo# (#multiplicador#x)!",
+      "💰 +#premio# #emoji_gold#"
+    ],
+    "perdeu": [
+      "╭┈━─═⎈⟬💸⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🎟️ *𝐑𝐀𝐒𝐏𝐀𝐃𝐈𝐍𝐇𝐀* · 💸",
+      "╰┈━─═┈═─━┈◈",
+      "👤 #jogador#",
+      "",
+      "#grade#",
+      "",
+      "😢 Sem trinca dessa vez. Foram #preco# #emoji_gold#."
+    ],
+    "ja_jogando": "🎟️ Você já tem uma raspadinha aberta! Manda o número (1-9) pra raspar."
+  },
+  "memoria": {
+    "mostra": [
+      "╭┈━─═⎈⟬🧠⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🧠 *𝐌𝐄𝐌𝐎́𝐑𝐈𝐀* · rodada #rodada#",
+      "╰┈━─═┈═─━┈◈",
+      "👤 #jogador#",
+      "",
+      "   #sequencia#",
+      "",
+      "👀 _Decore! (#tamanho# cores · vale #multiplicador#x)_",
+      "⏳ _Vou esconder em 3 segundos..._"
+    ],
+    "repita": [
+      "╭┈━─═⎈⟬🧠⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🧠 *𝐌𝐄𝐌𝐎́𝐑𝐈𝐀* · sua vez",
+      "╰┈━─═┈═─━┈◈",
+      "👤 #jogador#",
+      "",
+      "#legenda#",
+      "",
+      "✍️ _Repita as #tamanho# cores (ex.: 1 3 2) pra valer #multiplicador#x._",
+      "🏳️ _Ou mande *parar* pra sacar o que já tem._"
+    ],
+    "sacou": [
+      "╭┈━─═⎈⟬💰⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🧠 *𝐌𝐄𝐌𝐎́𝐑𝐈𝐀* · 💰",
+      "╰┈━─═┈═─━┈◈",
+      "👤 #jogador#",
+      "",
+      "🏆 Parou em #rodadas# rodada(s) certas!",
+      "💰 +#premio# #emoji_gold#"
+    ],
+    "errou": [
+      "╭┈━─═⎈⟬💥⟭⎈፞═─━┈◈",
+      "┃ ╏⸽ 🧠 *𝐌𝐄𝐌𝐎́𝐑𝐈𝐀* · 💥",
+      "╰┈━─═┈═─━┈◈",
+      "👤 #jogador#",
+      "",
+      "❌ Errou! A sequência era:",
+      "   #sequencia#",
+      "",
+      "💸 Foram #aposta# #emoji_gold#."
+    ],
+    "ajuda": "🧠 Use *#comando# <aposta>* pra começar o Simon de emojis.",
+    "ja_jogando": "🧠 Você já está numa partida de memória! Repita a sequência ou mande *parar*."
+  }
+}

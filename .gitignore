@@ -1,0 +1,33 @@
+# Segredos, credenciais e arquivos locais do cliente (NUNCA enviar ao Git)
+.env
+.env.*
+!.env.example
+!cliente.env.example
+.akira/
+config.json
+
+# Binários compilados
+bin/
+
+# Bancos de dados SQLite e sessões do WhatsApp
+Banco/*.db
+Banco/*.db-wal
+Banco/*.db-shm
+Banco/*.sqlite
+Banco/*.sqlite-wal
+Banco/*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Logs, temporários e backups locais
+logs/
+*.log
+*.tmp
+backups/
+*.bak
+
+# Ferramentas privadas e pacotes compactados
+*.zip
+*.tar.gz
+publicar-akira-system.sh

@@ -1,0 +1,70 @@
+# Akira MD (`0.9-beta`)
+
+Instalador e scripts de execução oficiais da **Akira MD** para Linux (VPS, servidor dedicado ou painel de hospedagem com console).
+
+## Requisitos
+
+- Linux `x86_64` (`amd64`) ou `aarch64` (`arm64`)
+- `bash`, `curl`, `python3`, `sha256sum` e certificados TLS atualizados
+- `ffmpeg` (recomendado para comandos de mídia e figurinhas)
+
+Não é necessário instalar Rust, Cargo, Node.js nem Docker no servidor do cliente.
+
+## Instalação rápida (Linux / VPS)
+
+```bash
+git clone https://github.com/notsnk7/akira-system.git && cd akira-system && chmod +x setup.sh start.sh atualizar.sh && ./setup.sh
+```
+
+## Instalação em painel de hospedagem (não interativa)
+
+Defina as variáveis privadas no ambiente do painel e rode:
+
+```bash
+AKIRA_SEM_INTERACAO=1 bash ./setup.sh
+```
+
+| Variável | Obrigatória | Padrão | Descrição |
+| --- | :---: | --- | --- |
+| `AKIRA_SEM_INTERACAO` | Sim | `0` | Use `1` para pular perguntas |
+| `AKIRA_KEY` | **Sim** | — | Chave de compra (nunca é gravada em disco) |
+| `AKIRA_NUMERO_DONO` | **Sim** | — | Número do dono com DDI (apenas dígitos, ex.: `5511999999999`) |
+| `AKIRA_NOME_BOT` | Não | `Akira MD` | Nome exibido pelo bot |
+| `AKIRA_NICK_DONO` | Não | `Dono` | Apelido do dono |
+| `AKIRA_PREFIXO` | Não | `#` | Prefixo dos comandos |
+| `AKIRA_CONEXAO` | Não | `qr` | Método de conexão: `qr` ou `code` |
+| `AKIRA_NUMERO_BOT` | Se `code` | — | Número do WhatsApp do bot com DDI |
+| `AKIRA_FUSO_UTC` | Não | `-3` | Fuso horário inteiro (ex.: `-3`, `-4`) |
+
+As integrações opcionais do cliente (`BRONXYS_KEY`, `ZERO_TWO_KEY`, `TERMAI_KEY`, `MP_PAYER_EMAIL`, `GITHUB_TOKEN`) ficam em `.env` baseado em `cliente.env.example` e são carregadas automaticamente pelo `start.sh`.
+
+## Uso no dia a dia
+
+```bash
+./start.sh               # inicia o bot (com lock contra instância dupla)
+./start.sh --versao      # mostra a versão do binário instalado
+./start.sh --checar      # valida config.json sem acessar a rede
+./start.sh --verificar   # testa a licença sem abrir o WhatsApp (bot parado)
+./atualizar.sh           # atualiza o binário preservando config.json, Banco/ e credencial
+./atualizar.sh --rollback # volta para o binário anterior (bin/akira-system.prev)
+```
+
+## Códigos de saída do `start.sh`
+
+- `0` — encerramento normal.
+- `1` — reinício solicitado ou falha do processo (reinicia automaticamente até `AKIRA_MAX_RESTARTS`, padrão `5`).
+- `64` — argumento inválido.
+- `75` — serviço indisponível ou licença já em uso por outra execução.
+- `78` — configuração ou licença recusada (não reinicia em loop).
+
+## Recuperação de erros HTTP
+
+- **403:** chave inválida, licença expirada/suspensa ou limite de instalações atingido. Confirme com o suporte ou libere uma vaga no painel.
+- **409:** outra execução já está usando esta instalação. Pare o processo anterior e aguarde alguns segundos.
+- **426:** versão desatualizada para a política da sua licença. Pare o bot e execute `./atualizar.sh`.
+- **429:** excesso de tentativas. Aguarde alguns segundos antes de tentar novamente.
+- **503:** distribuidor ou API de licenças temporariamente indisponível. Tente novamente em instantes.
+
+## Arquivos preservados
+
+O script de instalação e atualização **nunca** sobrescreve `Banco/bot.db`, `Banco/sessao.db`, `Banco/textos_gold.json`, `Banco/textos_ativacoes.json`, `Banco/Banner.jpg` ou um `config.json` já existente. Os créditos e licenças de terceiros estão em `AVISOS.txt`.
