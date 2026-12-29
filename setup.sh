@@ -47,17 +47,16 @@ EOF
   esac
 done
 
-# Helper compatível com consoles sem TTY (ex.: Pterodactyl / Bronxyshost):
-# imprime a pergunta direto em stdout (não depende de `read -p`).
+# O console da Bronxyshost (Pterodactyl) só exibe texto após quebra de linha (\n)!
 ask_line() {
   local prompt="$1"
   local default_val="${2:-}"
   local out_var="$3"
   local ans=""
   if [[ -n "$default_val" ]]; then
-    printf '%s [%s]: ' "$prompt" "$default_val"
+    printf '%s [%s]:\n' "$prompt" "$default_val"
   else
-    printf '%s: ' "$prompt"
+    printf '%s:\n' "$prompt"
   fi
   IFS= read -r ans || true
   ans="${ans%$'\r'}"
@@ -71,7 +70,7 @@ ask_secret() {
   local prompt="$1"
   local out_var="$2"
   local ans=""
-  printf '%s: ' "$prompt"
+  printf '%s:\n' "$prompt"
   if [[ -t 0 ]]; then
     IFS= read -r -s ans || true
     printf '\n'
@@ -133,13 +132,13 @@ NUMERO_DONO="${NUMERO_DONO//[^0-9]/}"
 NUMERO_BOT="${NUMERO_BOT//[^0-9]/}"
 CONEXAO="$(printf '%s' "$CONEXAO" | tr '[:upper:]' '[:lower:]')"
 
-[[ -n "$NUMERO_DONO" && ${#NUMERO_DONO} -ge 10 ]] || akira_die "Número do dono inválido. Informe apenas dígitos com DDI (ex.: 5511999999999)." 64
-[[ "$CONEXAO" == "qr" || "$CONEXAO" == "code" ]] || akira_die "Método de conexão inválido: '$CONEXAO'. Use 'qr' ou 'code'." 64
+[[ -n "$NUMERO_DONO" && ${#NUMERO_DONO} -ge 10 ]] || { akira_err "Número do dono inválido. Informe apenas dígitos com DDI (ex.: 5511999999999)."; exit 64; }
+[[ "$CONEXAO" == "qr" || "$CONEXAO" == "code" ]] || { akira_err "Método de conexão inválido: '$CONEXAO'. Use 'qr' ou 'code'."; exit 64; }
 if [[ "$CONEXAO" == "code" ]]; then
-  [[ -n "$NUMERO_BOT" && ${#NUMERO_BOT} -ge 10 ]] || akira_die "Para conexão 'code', informe o número do bot com DDI." 64
+  [[ -n "$NUMERO_BOT" && ${#NUMERO_BOT} -ge 10 ]] || { akira_err "Para conexão 'code', informe o número do bot com DDI."; exit 64; }
 fi
-[[ "$FUSO_UTC" =~ ^-?[0-9]{1,2}$ ]] || akira_die "Fuso horário inválido: '$FUSO_UTC'. Use inteiro como -3 ou -4." 64
-[[ "$PURCHASE_KEY" =~ ^[A-Za-z0-9._-]{24,128}$ ]] || akira_die "Chave de compra ausente ou com formato inválido." 64
+[[ "$FUSO_UTC" =~ ^-?[0-9]{1,2}$ ]] || { akira_err "Fuso horário inválido: '$FUSO_UTC'. Use inteiro como -3 ou -4."; exit 64; }
+[[ "$PURCHASE_KEY" =~ ^[A-Za-z0-9._-]{24,128}$ ]] || { akira_err "Chave de compra ausente ou com formato inválido."; exit 64; }
 
 INSTALL_ID="$(akira_get_or_create_install_id "$CRED_FILE" "$INSTALL_ID_FILE")"
 
