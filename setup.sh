@@ -47,6 +47,41 @@ EOF
   esac
 done
 
+# Helper compatível com consoles sem TTY (ex.: Pterodactyl / Bronxyshost):
+# imprime a pergunta direto em stdout (não depende de `read -p`).
+ask_line() {
+  local prompt="$1"
+  local default_val="${2:-}"
+  local out_var="$3"
+  local ans=""
+  if [[ -n "$default_val" ]]; then
+    printf '%s [%s]: ' "$prompt" "$default_val"
+  else
+    printf '%s: ' "$prompt"
+  fi
+  IFS= read -r ans || true
+  ans="${ans%$'\r'}"
+  if [[ -z "$ans" && -n "$default_val" ]]; then
+    ans="$default_val"
+  fi
+  printf -v "$out_var" '%s' "$ans"
+}
+
+ask_secret() {
+  local prompt="$1"
+  local out_var="$2"
+  local ans=""
+  printf '%s: ' "$prompt"
+  if [[ -t 0 ]]; then
+    IFS= read -r -s ans || true
+    printf '\n'
+  else
+    IFS= read -r ans || true
+  fi
+  ans="${ans%$'\r'}"
+  printf -v "$out_var" '%s' "$ans"
+}
+
 akira_log "Akira MD · Instalação (${ARCH})"
 akira_log "Verificando disponibilidade do distribuidor (${ORIGIN})..."
 akira_check_readyz "$ORIGIN" || exit 75
@@ -61,7 +96,6 @@ akira_verify_manifest "$ORIGIN" "$RELEASE_FILE" "$ARCH" "$MANIFEST_INFO" || exit
 EXPECTED_SHA="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["sha256"])' "$MANIFEST_INFO")"
 EXPECTED_BYTES="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["bytes"])' "$MANIFEST_INFO")"
 
-# Coleta de configuração do cliente
 NOME_BOT="${AKIRA_NOME_BOT:-Akira MD}"
 NICK_DONO="${AKIRA_NICK_DONO:-Dono}"
 NUMERO_DONO="${AKIRA_NUMERO_DONO:-}"
@@ -72,36 +106,29 @@ FUSO_UTC="${AKIRA_FUSO_UTC:--3}"
 PURCHASE_KEY="${AKIRA_KEY:-}"
 
 if [[ "$NON_INTERACTIVE" != "1" ]]; then
-  read -r -p "Nome do bot [${NOME_BOT}]: " input_nome || true
-  [[ -n "$input_nome" ]] && NOME_BOT="$input_nome"
+  printf '\n--- Configuração da Akira MD ---\n'
+  ask_line "Nome do bot" "$NOME_BOT" NOME_BOT
+  ask_line "Seu apelido (nick_dono)" "$NICK_DONO" NICK_DONO
+  ask_line "Número do dono com DDI (ex.: 5511999999999)" "$NUMERO_DONO" NUMERO_DONO
+  ask_line "Prefixo dos comandos" "$PREFIXO" PREFIXO
+  ask_line "Método de conexão (qr ou code)" "$CONEXAO" CONEXAO
 
-  read -r -p "Seu apelido (nick_dono) [${NICK_DONO}]: " input_nick || true
-  [[ -n "$input_nick" ]] && NICK_DONO="$input_nick"
-
-  read -r -p "Número do dono com DDI (ex.: 5511999999999): " input_dono || true
-  [[ -n "$input_dono" ]] && NUMERO_DONO="$input_dono"
-
-  read -r -p "Prefixo dos comandos [${PREFIXO}]: " input_pref || true
-  [[ -n "$input_pref" ]] && PREFIXO="$input_pref"
-
-  read -r -p "Método de conexão (qr ou code) [${CONEXAO}]: " input_con || true
-  [[ -n "$input_con" ]] && CONEXAO="$input_con"
-
-  if [[ "$CONEXAO" == "code" ]]; then
-    read -r -p "Número do WhatsApp do bot com DDI (para pairing code): " input_bot || true
-    [[ -n "$input_bot" ]] && NUMERO_BOT="$input_bot"
+  CONEXAO_LOWER="$(printf '%s' "$CONEXAO" | tr '[:upper:]' '[:lower:]')"
+  if [[ "$CONEXAO_LOWER" == "code" ]]; then
+    ask_line "Número do WhatsApp do bot com DDI (para pairing code)" "$NUMERO_BOT" NUMERO_BOT
   fi
 
-  read -r -p "Fuso horário UTC [${FUSO_UTC}]: " input_fuso || true
-  [[ -n "$input_fuso" ]] && FUSO_UTC="$input_fuso"
+  ask_line "Fuso horário UTC" "$FUSO_UTC" FUSO_UTC
 
   if [[ -z "$PURCHASE_KEY" ]]; then
-    read -r -s -p "Chave de compra Akira (não será exibida): " PURCHASE_KEY || true
-    printf '\n'
+    if [[ -t 0 ]]; then
+      ask_secret "Chave de compra Akira (oculta)" PURCHASE_KEY
+    else
+      ask_secret "Chave de compra Akira (cole e pressione Enter)" PURCHASE_KEY
+    fi
   fi
 fi
 
-# Normalização e validação básica dos campos
 NUMERO_DONO="${NUMERO_DONO//[^0-9]/}"
 NUMERO_BOT="${NUMERO_BOT//[^0-9]/}"
 CONEXAO="$(printf '%s' "$CONEXAO" | tr '[:upper:]' '[:lower:]')"
@@ -114,10 +141,8 @@ fi
 [[ "$FUSO_UTC" =~ ^-?[0-9]{1,2}$ ]] || akira_die "Fuso horário inválido: '$FUSO_UTC'. Use inteiro como -3 ou -4." 64
 [[ "$PURCHASE_KEY" =~ ^[A-Za-z0-9._-]{24,128}$ ]] || akira_die "Chave de compra ausente ou com formato inválido." 64
 
-# Garante install_id persistido ANTES da primeira ativação
 INSTALL_ID="$(akira_get_or_create_install_id "$CRED_FILE" "$INSTALL_ID_FILE")"
 
-# Ativa a licença via stdin/arquivo temporário 600 (nunca expõe chave em argv/logs)
 TMP_REQ="$(mktemp)"
 TMP_RESP="$(mktemp)"
 chmod 600 "$TMP_REQ" "$TMP_RESP"
@@ -166,11 +191,9 @@ akira_write_atomic_600 "$CRED_FILE" "$CRED_JSON"
 unset CRED_JSON
 akira_log "Credencial salva com segurança em .akira/credencial.json (permissão 600)."
 
-# Baixa e valida o binário compilado
 akira_log "Baixando binário (${EXPECTED_BYTES} bytes)..."
 akira_download_binary "$ORIGIN" "$CRED_FILE" "$ARCH" "$EXPECTED_SHA" "$EXPECTED_BYTES" "$BIN_FILE" || exit 1
 
-# Gera config.json a partir do template sem sobrescrever Banco/ nem config existente se já houver
 if [[ -f "$CONFIG_FILE" ]]; then
   akira_log "config.json já existe — preservando configurações atuais."
 else
@@ -197,7 +220,6 @@ fi
 
 mkdir -p "${SCRIPT_DIR}/Banco"
 
-# Validação final do binário
 if [[ -x "$BIN_FILE" ]]; then
   akira_log "Validando binário instalado..."
   "$BIN_FILE" --versao || true
