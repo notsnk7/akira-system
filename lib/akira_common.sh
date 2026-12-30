@@ -192,14 +192,6 @@ akira_load_client_env() {
   done < "$env_file"
 }
 
-akira_baixar_scripts() {
-  akira_check_cmd git && [[ -d .git ]] || return 1
-  git fetch --quiet origin main \
-    && git -c user.name=akira -c user.email=akira@localhost stash push --quiet -- . ':!Banco' \
-    && git reset --quiet FETCH_HEAD \
-    && git checkout --quiet -- . ':!Banco'
-}
-
 akira_curl_common_flags() {
   local origin="$1"
   CURL_FLAGS=(--silent --show-error --max-time 30 --max-redirs 0)

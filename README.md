@@ -5,7 +5,7 @@ Instalador e scripts de execução oficiais da **Akira MD** para Linux (VPS, ser
 ## Requisitos
 
 - Linux `x86_64` (`amd64`) ou `aarch64` (`arm64`)
-- `git`, `bash`, `curl`, `python3`, `sha256sum` e certificados TLS atualizados
+- `git`, `bash`, `curl`, `tar`, `python3`, `sha256sum` e certificados TLS atualizados
 - `ffmpeg` (recomendado para comandos de mídia e figurinhas)
 
 Não é necessário instalar Rust, Cargo, Node.js nem Docker no servidor do cliente.
@@ -45,7 +45,7 @@ As integrações opcionais do cliente (`BRONXYS_KEY`, `ZERO_TWO_KEY`, `TERMAI_KE
 ./start.sh --versao      # mostra a versão instalada ou, sem binário, a do pacote
 ./start.sh --checar      # valida config.json sem acessar a rede
 ./start.sh --verificar   # testa a licença sem abrir o WhatsApp (bot parado)
-./atualizar.sh           # atualiza o binário preservando config.json, Banco/ e credencial
+./atualizar.sh           # baixa os scripts e o binário novos, preservando config.json, .env, Banco/ e credencial
 ./atualizar.sh --rollback # volta para o binário anterior (bin/akira-system.prev)
 ```
 
@@ -55,6 +55,10 @@ Quando sai uma versão nova, o bot avisa no privado do dono. Dá para atualizar 
 
 - pelo WhatsApp: `#atualizarbot`
 - pelo terminal, com o bot parado: `bash atualizar.sh`
+
+O `atualizar.sh` baixa de novo todos os scripts do repositório antes de trocar o binário, mesmo em pasta sem `.git`. Se você mexeu em algum script, a mudança é sobrescrita.
+
+Se a sua pasta é antiga e aparece "build divergente", troque só o arquivo `atualizar.sh` pelo deste repositório e rode `bash atualizar.sh` outra vez.
 
 Para não receber os avisos, use `#avisoupdate off` (ou `0`). Para ver a sua chave escondida, a validade e quantos bots ela atende, use `#mykey`.
 

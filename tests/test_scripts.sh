@@ -109,6 +109,7 @@ try:
             "AKIRA_PREFIXO": "!",
             "AKIRA_CONEXAO": "qr",
             "AKIRA_FUSO_UTC": "-3",
+            "AKIRA_SCRIPTS_NOVOS": "1",
         })
 
         res = subprocess.run(["bash", str(tmp / "setup.sh")], cwd=tmp, env=env, capture_output=True, text=True)
