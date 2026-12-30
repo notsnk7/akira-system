@@ -175,7 +175,7 @@ akira_load_client_env() {
     key="${key#"${key%%[![:space:]]*}"}"
     key="${key%"${key##*[![:space:]]}"}"
     case "$key" in
-      BRONXYS_KEY|ZERO_TWO_KEY|TERMAI_KEY|MP_PAYER_EMAIL|GITHUB_TOKEN)
+      TERMAI_KEY|MP_PAYER_EMAIL)
         # Remove aspas simples ou duplas externas se presentes
         if [[ "$val" =~ ^\"(.*)\"$ ]]; then
           val="${BASH_REMATCH[1]}"

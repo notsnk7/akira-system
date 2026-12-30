@@ -1,4 +1,4 @@
-# Akira MD (`0.9.1-beta`)
+# Akira MD (`0.9.1-fix`)
 
 Instalador e scripts de execução oficiais da **Akira MD** para Linux (VPS, servidor dedicado ou painel de hospedagem com console).
 
@@ -36,7 +36,9 @@ AKIRA_SEM_INTERACAO=1 bash ./setup.sh
 | `AKIRA_NUMERO_BOT` | Se `code` | — | Número do WhatsApp do bot com DDI |
 | `AKIRA_FUSO_UTC` | Não | `-4` | Fuso horário inteiro (ex.: `-3`, `-4`) |
 
-As integrações opcionais do cliente (`BRONXYS_KEY`, `ZERO_TWO_KEY`, `TERMAI_KEY`, `MP_PAYER_EMAIL`, `GITHUB_TOKEN`) ficam em `.env` baseado em `cliente.env.example` e são carregadas automaticamente pelo `start.sh`.
+As integrações da Bronxys, Zero Two e GitHub são administradas pelo distribuidor. As integrações locais opcionais `TERMAI_KEY` e `MP_PAYER_EMAIL` podem ser configuradas em `.env` com base em `cliente.env.example`.
+
+Os dados necessários para cada consulta ou upload centralizado passam pelo distribuidor e pelos provedores. `#upload` sem número envia a todos os provedores, inclusive ao repositório público do GitHub. `#upload 2` seleciona a Bronxys e `#upload 3` seleciona o GitHub. Use só arquivos autorizados para publicação. Essas duas opções têm limite de 16 MiB por arquivo. A sessão do WhatsApp permanece local.
 
 ## Uso no dia a dia
 
