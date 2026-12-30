@@ -1,4 +1,4 @@
-# Akira MD (`0.9.1-fix`)
+# Akira MD (`0.9.1-final`)
 
 Instalador e scripts de execução oficiais da **Akira MD** para Linux (VPS, servidor dedicado ou painel de hospedagem com console).
 

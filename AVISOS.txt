@@ -1,4 +1,4 @@
-Akira 0.9.1-fix • componentes de terceiros
+Akira 0.9.1-final • componentes de terceiros
 
 aead 0.6.1 • MIT OR Apache-2.0 • https://github.com/RustCrypto/traits
 aes 0.9.4 • MIT OR Apache-2.0 • https://github.com/RustCrypto/block-ciphers
