@@ -1,6 +1,6 @@
 {
   "nome_bot": "Akira MD",
-  "versao": "0.9-beta",
+  "versao": "0.9.1-beta",
   "nick_dono": "𝒓͟𝒆𝒒𑄉̄͟𝒖𝒊𝒓𝒆 ⋕᥉ᥕᥲg",
   "menu_imagem": "Banco/Banner.jpg",
   "numero_dono": "",
@@ -24,6 +24,7 @@
   "preaquecer_grupos": true,
   "aquecer_envio": true,
   "sugerir_comando": true,
+  "aviso_update": true,
   "threads": 0,
   "sqlite_cache_mb": 8,
   "github_repo": ""

@@ -1,11 +1,11 @@
-# Akira MD (`0.9-beta`)
+# Akira MD (`0.9.1-beta`)
 
 Instalador e scripts de execução oficiais da **Akira MD** para Linux (VPS, servidor dedicado ou painel de hospedagem com console).
 
 ## Requisitos
 
 - Linux `x86_64` (`amd64`) ou `aarch64` (`arm64`)
-- `bash`, `curl`, `python3`, `sha256sum` e certificados TLS atualizados
+- `git`, `bash`, `curl`, `python3`, `sha256sum` e certificados TLS atualizados
 - `ffmpeg` (recomendado para comandos de mídia e figurinhas)
 
 Não é necessário instalar Rust, Cargo, Node.js nem Docker no servidor do cliente.
@@ -34,7 +34,7 @@ AKIRA_SEM_INTERACAO=1 bash ./setup.sh
 | `AKIRA_PREFIXO` | Não | `#` | Prefixo dos comandos |
 | `AKIRA_CONEXAO` | Não | `qr` | Método de conexão: `qr` ou `code` |
 | `AKIRA_NUMERO_BOT` | Se `code` | — | Número do WhatsApp do bot com DDI |
-| `AKIRA_FUSO_UTC` | Não | `-3` | Fuso horário inteiro (ex.: `-3`, `-4`) |
+| `AKIRA_FUSO_UTC` | Não | `-4` | Fuso horário inteiro (ex.: `-3`, `-4`) |
 
 As integrações opcionais do cliente (`BRONXYS_KEY`, `ZERO_TWO_KEY`, `TERMAI_KEY`, `MP_PAYER_EMAIL`, `GITHUB_TOKEN`) ficam em `.env` baseado em `cliente.env.example` e são carregadas automaticamente pelo `start.sh`.
 
@@ -42,19 +42,29 @@ As integrações opcionais do cliente (`BRONXYS_KEY`, `ZERO_TWO_KEY`, `TERMAI_KE
 
 ```bash
 ./start.sh               # inicia o bot (com lock contra instância dupla)
-./start.sh --versao      # mostra a versão do binário instalado
+./start.sh --versao      # mostra a versão instalada ou, sem binário, a do pacote
 ./start.sh --checar      # valida config.json sem acessar a rede
 ./start.sh --verificar   # testa a licença sem abrir o WhatsApp (bot parado)
 ./atualizar.sh           # atualiza o binário preservando config.json, Banco/ e credencial
 ./atualizar.sh --rollback # volta para o binário anterior (bin/akira-system.prev)
 ```
 
+## Atualização
+
+Quando sai uma versão nova, o bot avisa no privado do dono. Dá para atualizar de dois jeitos:
+
+- pelo WhatsApp: `#atualizarbot`
+- pelo terminal, com o bot parado: `bash atualizar.sh`
+
+Para não receber os avisos, use `#avisoupdate off` (ou `0`). Para ver a sua chave escondida, a validade e quantos bots ela atende, use `#mykey`.
+
 ## Códigos de saída do `start.sh`
 
 - `0` — encerramento normal.
+- `10` — atualização pedida pelo `atualizarbot` (atualiza e religa sozinho).
 - `1` — reinício solicitado ou falha do processo (reinicia automaticamente até `AKIRA_MAX_RESTARTS`, padrão `5`).
 - `64` — argumento inválido.
-- `75` — serviço indisponível ou licença já em uso por outra execução.
+- `75` — serviço indisponível ou licença já em uso por outra execução (tenta de novo a cada 30 s).
 - `78` — configuração ou licença recusada (não reinicia em loop).
 
 ## Recuperação de erros HTTP

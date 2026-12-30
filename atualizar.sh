@@ -52,6 +52,13 @@ if akira_check_cmd flock && [[ -f "$LOCK_FILE" ]]; then
   fi
 fi
 
+if [[ "${AKIRA_SCRIPTS_NOVOS:-0}" != "1" ]]; then
+  if akira_baixar_scripts; then
+    AKIRA_SCRIPTS_NOVOS=1 exec bash ./atualizar.sh
+  fi
+  akira_warn "Não consegui buscar os scripts novos no GitHub. Seguindo com os desta pasta."
+fi
+
 akira_log "Verificando disponibilidade do distribuidor (${ORIGIN})..."
 akira_check_readyz "$ORIGIN" || exit 75
 

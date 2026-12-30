@@ -16,6 +16,20 @@ ENV_FILE="${SCRIPT_DIR}/.env"
 
 MAX_RESTARTS="${AKIRA_MAX_RESTARTS:-5}"
 
+# Também funciona na pasta pública antes de configurar o WhatsApp.
+if [[ "${1:-}" == "--versao" && "$#" == 1 ]]; then
+  if [[ -x "$BIN_FILE" ]]; then
+    exec "$BIN_FILE" --versao
+  fi
+  [[ -f release.json ]] || akira_die "Faltou release.json na pasta de scripts." 78
+  exec python3 - <<'PYTHON'
+import json
+with open("release.json", encoding="utf-8") as arquivo:
+    r = json.load(arquivo)
+print("Akira {} • build {} • versão do pacote".format(r["versao"], r["build"]))
+PYTHON
+fi
+
 [[ -x "$BIN_FILE" ]] || akira_die "Binário bin/akira-system não encontrado ou sem permissão. Execute ./setup.sh primeiro." 78
 [[ -f "$CONFIG_FILE" ]] || akira_die "config.json não encontrado. Execute ./setup.sh primeiro." 78
 [[ -f "$CRED_FILE" ]] || akira_die ".akira/credencial.json não encontrado. Execute ./setup.sh primeiro." 78
@@ -32,6 +46,7 @@ if (( $# > 0 )); then
 fi
 
 akira_ensure_private_dir "${SCRIPT_DIR}/.akira"
+export AKIRA_START=1
 
 # Impede duas instâncias simultâneas
 if akira_check_cmd flock; then
@@ -84,11 +99,19 @@ while true; do
       akira_warn "Processo encerrou com código 1. Tentativa ${restarts}/${MAX_RESTARTS} em ${delay}s..."
       sleep "$delay"
       ;;
+    10)
+      akira_log "Atualizando..."
+      exec 9>&-
+      bash ./atualizar.sh || akira_warn "A atualização falhou. Voltando com a versão instalada."
+      exec bash ./start.sh
+      ;;
     64)
       akira_die "Argumento inválido (código 64). Verifique os parâmetros de execução." 64
       ;;
     75)
-      akira_die "Serviço indisponível ou licença já em uso por outra execução (código 75). Aguarde e tente novamente." 75
+      akira_warn "Serviço indisponível ou licença já em uso por outra execução (código 75). Tentando de novo em 30s..."
+      sleep 30 9>&- &
+      wait $!
       ;;
     78)
       akira_die "Configuração ou licença recusada (código 78). Revise config.json ou contate o suporte. Sem reinício automático." 78
