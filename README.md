@@ -1,4 +1,4 @@
-# Akira MD (`0.9.1-final`)
+# Akira MD (`0.9`)
 
 Instalador e scripts de execução oficiais da **Akira MD** para Linux (VPS, servidor dedicado ou painel de hospedagem com console).
 
@@ -39,6 +39,8 @@ AKIRA_SEM_INTERACAO=1 bash ./setup.sh
 As integrações da Bronxys, Zero Two e GitHub são administradas pelo distribuidor. As integrações locais opcionais `TERMAI_KEY` e `MP_PAYER_EMAIL` podem ser configuradas em `.env` com base em `cliente.env.example`.
 
 Os dados necessários para cada consulta ou upload centralizado passam pelo distribuidor e pelos provedores. `#upload` sem número envia a todos os provedores, inclusive ao repositório público do GitHub. `#upload 2` seleciona a Bronxys e `#upload 3` seleciona o GitHub. Use só arquivos autorizados para publicação. Essas duas opções têm limite de 16 MiB por arquivo. A sessão do WhatsApp permanece local.
+
+Dois recursos usam serviços públicos de fora, direto da sua hospedagem: as Boas-vindas 2 (Canvas) mandam o número de quem entrou, o nome do grupo e o link da foto para `api.popcat.xyz`, e a figurinha `qc` manda o texto, o nome e o link da foto para `quote.yuri.ly` ou `bot.lyo.su`. O endereço, os fundos e os títulos do Canvas ficam na seção `bemvindo` de `Banco/textos_ativacoes.json`.
 
 ## Uso no dia a dia
 
