@@ -1,0 +1,25 @@
+[
+  {
+    "versao": "0.9",
+    "mudancas": [
+      "Boas-vindas em três modelos (texto, cartão e foto), com espera de 5, 10 ou 15 segundos",
+      "Ativações novas: Anti Flood, Anti Spam, Anti Apagar, Anti Editar e Modo Parceria",
+      "Comandos de grupo: nomegp, descgp, fotogp, regras, setregras e admins",
+      "Comandos do dono: block, listagp, bangp, logs, limparcache e addpremium",
+      "Figurinhas: qc, ttp, attp e audiovisual"
+    ]
+  },
+  {
+    "versao": "0.9.3",
+    "mudancas": [
+      "Anti Ligação do grupo: quem ligar leva advertência ou ban (anticall)",
+      "O config-bot ganhou o anticall do privado e o antipv: bloquear, ignorar ou responder uma mensagem",
+      "Menu info: explica cada sistema, e o infocmd mostra a ficha de qualquer comando",
+      "entrar e sair: o bot entra ou sai de um grupo pelo link",
+      "fechar-abrirgp: o grupo fecha e abre sozinho na hora marcada",
+      "limpar: limpa a tela do chat",
+      "get: o dono extrai o JSON completo de uma mensagem",
+      "changelogs: o que mudou em cada versão"
+    ]
+  }
+]
