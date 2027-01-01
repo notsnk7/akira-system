@@ -1,0 +1,74 @@
+{
+  "nomeTema": "padrao",
+  "emoji": "🤍",
+  "menu": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "geral": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "figurinhas": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "download": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "brincadeiras": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "gold": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "emojigold": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "grupo": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "adm": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "aluguel": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "dono": {
+    "url": "Banco/Banner.jpg",
+    "type": "img"
+  },
+  "status1": {
+    "url": "",
+    "type": "img"
+  },
+  "infobot": {
+    "url": "",
+    "type": "img"
+  },
+  "proprietario": {
+    "url": "",
+    "type": "img"
+  },
+  "criador": {
+    "url": "",
+    "type": "img"
+  },
+  "estiloMenu": {
+    "tituloPrefix": "╭┈━─═┈═─━┈◈\n┃ ⦑⟜፞͜─͠━͜─͠━͜─፞⎈⟬{EMOJI}⟭⎈፞─͜━͠─͜━͠─፞⟝⦒\n┃ ╏⸽ ㅤㅤㅤㅤㅤ *{TITULO}*\n┃ ⦑⟜፞͜─͠━͜─͠━͜─፞⎈⟬{EMOJI}⟭⎈፞─͜━͠─͜━͠─፞⟝⦒\n╰┈━─═┈═─━┈◈",
+    "infoLinha": "{INFO}",
+    "comandosCabecalho": "╭┈━─═┈═─━┈◈\n┃ ⦑⟜፞͜─͠━͜─͠━͜─፞⎈⟬{EMOJI}⟭⎈፞─͜━͠─͜━͠─፞⟝⦒",
+    "formatoComando": "┃ ╏⸽ ◈⃟⥤{EMOJI} {PREFIXO}{COMANDO}{DESCRICAO}",
+    "comandosRodape": "┃ ⦑⟜፞͜─͠━͜─͠━͜─፞⎈⟬{EMOJI}⟭⎈፞─͜━͠─͜━͠─፞⟝⦒\n╰┈━─═┈═─━┈◈",
+    "separadorSecao": "\n\n"
+  },
+  "erroComando": "❌ O comando *{PREFIXO}{COMANDO}* não existe. Veja a lista em *{PREFIXO}menu*.",
+  "erroComandoSugestao": "❌ O comando *{PREFIXO}{COMANDO}* não existe.\nVocê quis dizer *{PREFIXO}{SUGESTAO}*?"
+}

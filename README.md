@@ -53,6 +53,38 @@ Dois recursos usam serviços públicos de fora, direto da sua hospedagem: as Boa
 ./atualizar.sh --rollback # volta para o binário anterior (bin/akira-system.prev)
 ```
 
+## Personalizar os menus da Akira
+
+Edite `Banco/padrao.json` na instalação do bot e salve em UTF-8. A próxima consulta lê a alteração. O arquivo vem com o visual da Akira 0.9 e o emoji 🤍. Se o arquivo faltar na inicialização, o bot cria o modelo. Se o JSON estiver inválido, o bot usa a cópia interna e preserva o arquivo para você corrigir. Um campo vazio ou com tipo incorreto usa o padrão daquele campo.
+
+### Banners
+
+Cada entrada tem `url` e `type`. Use um link direto HTTP/HTTPS ou um arquivo dentro de `Banco/`, com até 16 MiB. Para JPEG ou PNG use `img`. Para MP4 em repetição ou GIF use `gif`. O GIF original requer `ffmpeg`. Para dar uma capa própria ao menu de administração, salve a imagem como `Banco/adm.jpg` e altere apenas o objeto `adm` para `{"url": "Banco/adm.jpg", "type": "img"}`.
+
+| Campo | Onde aparece |
+| --- | --- |
+| `menu` | Menu principal e capa geral dos submenus |
+| `geral`, `figurinhas`, `download`, `brincadeiras` | `#menu geral`, `#menu figurinhas`, `#menu downloads` e `#menu brincadeiras` |
+| `gold`, `emojigold`, `grupo` | `#menu gold`, `#menu emojigold` e `#menu grupo` |
+| `adm`, `aluguel`, `dono` | `#menu adm`, `#menu aluguel` e `#menu dono` |
+| `status1`, `infobot`, `proprietario`, `criador` | `#status`, `#infobot`, `#dono` e `#criador`. Deixe a URL vazia para manter só o texto |
+
+Os submenus com `Banco/Banner.jpg` herdam a capa geral. A Akira tenta a capa específica, a geral, a configurada por `#config-bot -fotomenu` e o banner original, nessa ordem. Se o envio de mídia falhar, o texto continua disponível. `#config-bot -fotomenu off` desliga as capas e `#config-bot -fotomenu padrao` volta ao tema.
+
+### Texto e erros
+
+Em `estiloMenu`, `tituloPrefix` define a moldura do título. `separadorSecao` separa o título da lista. `comandosCabecalho`, `formatoComando` e `comandosRodape` formatam a lista. `infoLinha` define a descrição ao consultar um comando, como `#menu ping`. A lista mantém os comandos e permissões do bot.
+
+| Marcador | Valor |
+| --- | --- |
+| `{EMOJI}`, `{TITULO}` | Emoji do tema e título do menu |
+| `{PREFIXO}`, `{COMANDO}` | Prefixo em uso e nome do comando ou atalho do submenu |
+| `{DESCRICAO}` | Argumentos de uso em itálico, quando houver |
+| `{INFO}` | Descrição do comando ou nome da categoria na lista principal |
+| `{SUGESTAO}` | Nome sugerido em `erroComandoSugestao` |
+
+O campo `erroComando` controla o aviso de comando inexistente. `erroComandoSugestao` é usado quando há um nome parecido. Com o prefixo `!`, o aviso padrão para `!teste` é `❌ O comando *!teste* não existe. Veja a lista em *!menu*.` Para testar as alterações, use o seu prefixo em `#menu`, `#menu adm`, `#menu ping` e `#teste`.
+
 ## Atualização
 
 Quando sai uma versão nova, o bot avisa no privado do dono. Dá para atualizar de dois jeitos:
@@ -85,4 +117,4 @@ Para não receber os avisos, use `#avisoupdate off` (ou `0`). Para ver a sua cha
 
 ## Arquivos preservados
 
-O script de instalação e atualização **nunca** sobrescreve `Banco/bot.db`, `Banco/sessao.db`, `Banco/textos_gold.json`, `Banco/textos_ativacoes.json`, `Banco/Banner.jpg` ou um `config.json` já existente. Os créditos e licenças de terceiros estão em `AVISOS.txt`.
+O script de instalação e atualização **nunca** sobrescreve `Banco/bot.db`, `Banco/sessao.db`, `Banco/textos_gold.json`, `Banco/textos_ativacoes.json`, `Banco/Banner.jpg`, `Banco/padrao.json` ou um `config.json` já existente. Os créditos e licenças de terceiros estão em `AVISOS.txt`.

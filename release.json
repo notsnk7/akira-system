@@ -1,14 +1,14 @@
 {
   "versao": "0.9",
-  "build": "0.9.2",
+  "build": "0.9.3",
   "arquivos": {
     "x86_64": {
-      "bytes": 43704488,
-      "sha256": "caabebfdf7bccd2b3bc0c8c61e053557d5e6f1f425225310c2656d61fce8fa57"
+      "bytes": 46561192,
+      "sha256": "3d78dbc1411f748930aa52185fa20b30f949abbb2a10d0b4350ad7e04b5a7820"
     },
     "aarch64": {
-      "bytes": 38698512,
-      "sha256": "cd40cc046a16d0f51c36d66aaf1ce6d6e349180b0483b05f68ed09984896eacf"
+      "bytes": 41580560,
+      "sha256": "db5eb570fc0e512c52557a6b554e734375214b90db25a00e6e14202f91d0bd0f"
     }
   }
 }
