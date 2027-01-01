@@ -27,14 +27,14 @@ baixar_repo() {
   [[ -s "$novo/release.json" && -s "$novo/atualizar.sh" ]] || return 1
   # Apenas os arquivos públicos necessários. Nunca copie ambiente, credenciais, binários ou Banco.
   [[ ! -L "$novo/lib" && ! -L lib ]] || return 1
-  for arquivo in .gitignore README.md AVISOS.txt setup.sh start.sh atualizar.sh lib/akira_common.sh cliente.env.example config.json.template release.json; do
+  for arquivo in .gitignore README.md setup.sh start.sh atualizar.sh lib/akira_common.sh cliente.env.example config.json.template release.json; do
     [[ -f "$novo/$arquivo" && ! -L "$novo/$arquivo" && ! -L "$arquivo" && ! -d "$arquivo" ]] || return 1
   done
   mkdir -p lib || return 1
-  for arquivo in .gitignore README.md AVISOS.txt setup.sh start.sh atualizar.sh lib/akira_common.sh cliente.env.example config.json.template release.json; do
+  for arquivo in .gitignore README.md setup.sh start.sh atualizar.sh lib/akira_common.sh cliente.env.example config.json.template release.json; do
     mv -f "$novo/$arquivo" "$arquivo" || return 1
   done
-  rm -rf "$novo"
+  rm -rf "$novo" AVISOS.txt
   if grep -qs 'notsnk7/akira-system' .git/config; then
     { timeout 60 git fetch -q origin main && git reset -q FETCH_HEAD; } >/dev/null 2>&1 9>&- || true
   fi

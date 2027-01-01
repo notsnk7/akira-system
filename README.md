@@ -1,4 +1,4 @@
-# Akira MD (`0.9`)
+# Akira MD
 
 Instalador e scripts de execução oficiais da **Akira MD** para Linux (VPS, servidor dedicado ou painel de hospedagem com console).
 
@@ -49,13 +49,16 @@ Dois recursos usam serviços públicos de fora, direto da sua hospedagem: as Boa
 ./start.sh --versao      # mostra a versão instalada ou, sem binário, a do pacote
 ./start.sh --checar      # valida config.json sem acessar a rede
 ./start.sh --verificar   # testa a licença sem abrir o WhatsApp (bot parado)
+./start.sh --avisos      # mostra as licenças dos componentes de terceiros
 ./atualizar.sh           # baixa os scripts e o binário novos, preservando config.json, .env, Banco/ e credencial
 ./atualizar.sh --rollback # volta para o binário anterior (bin/akira-system.prev)
 ```
 
+No WhatsApp, `#menu` mostra os comandos, `#menu info` explica cada sistema e `#changelogs` mostra o que mudou em cada versão.
+
 ## Personalizar os menus da Akira
 
-Edite `Banco/padrao.json` na instalação do bot e salve em UTF-8. A próxima consulta lê a alteração. O arquivo vem com o visual da Akira 0.9 e o emoji 🤍. Se o arquivo faltar na inicialização, o bot cria o modelo. Se o JSON estiver inválido, o bot usa a cópia interna e preserva o arquivo para você corrigir. Um campo vazio ou com tipo incorreto usa o padrão daquele campo.
+Edite `Banco/padrao.json` na instalação do bot e salve em UTF-8 com até 64 KiB. A próxima consulta lê a alteração. O arquivo vem com o visual da Akira 0.10 e o emoji 🤍. Se o arquivo faltar na inicialização, o bot cria o modelo. Se o JSON estiver inválido, o bot usa a cópia interna e preserva o arquivo para você corrigir. Um campo vazio ou com tipo incorreto usa o padrão daquele campo.
 
 ### Banners
 
@@ -64,6 +67,8 @@ Cada entrada tem `url` e `type`. Use um link direto HTTP/HTTPS ou um arquivo den
 | Campo | Onde aparece |
 | --- | --- |
 | `menu` | Menu principal e capa geral dos submenus |
+| `info` | `#menu info`, com os guias, o histórico e a ajuda de comandos |
+| `scripts` | `#menu scripts`, quando houver scripts visíveis para você |
 | `geral`, `figurinhas`, `download`, `brincadeiras` | `#menu geral`, `#menu figurinhas`, `#menu downloads` e `#menu brincadeiras` |
 | `gold`, `emojigold`, `grupo` | `#menu gold`, `#menu emojigold` e `#menu grupo` |
 | `adm`, `aluguel`, `dono` | `#menu adm`, `#menu aluguel` e `#menu dono` |
@@ -73,7 +78,7 @@ Os submenus com `Banco/Banner.jpg` herdam a capa geral. A Akira tenta a capa esp
 
 ### Texto e erros
 
-Em `estiloMenu`, `tituloPrefix` define a moldura do título. `separadorSecao` separa o título da lista. `comandosCabecalho`, `formatoComando` e `comandosRodape` formatam a lista. `infoLinha` define a descrição ao consultar um comando, como `#menu ping`. A lista mantém os comandos e permissões do bot.
+Em `estiloMenu`, `tituloPrefix` define a moldura do título. `separadorSecao` separa o título da lista. `comandosCabecalho`, `formatoComando` e `comandosRodape` formatam a lista. `infoLinha` define a descrição ao consultar um comando, como `#menu ping` ou `#infocmd ban`. A lista mantém os comandos e permissões do bot.
 
 | Marcador | Valor |
 | --- | --- |
@@ -83,7 +88,14 @@ Em `estiloMenu`, `tituloPrefix` define a moldura do título. `separadorSecao` se
 | `{INFO}` | Descrição do comando ou nome da categoria na lista principal |
 | `{SUGESTAO}` | Nome sugerido em `erroComandoSugestao` |
 
-O campo `erroComando` controla o aviso de comando inexistente. `erroComandoSugestao` é usado quando há um nome parecido. Com o prefixo `!`, o aviso padrão para `!teste` é `❌ O comando *!teste* não existe. Veja a lista em *!menu*.` Para testar as alterações, use o seu prefixo em `#menu`, `#menu adm`, `#menu ping` e `#teste`.
+O campo `erroComando` controla o aviso de comando inexistente. `erroComandoSugestao` é usado quando há um nome parecido. Com o prefixo `!`, o aviso padrão para `!teste` é `❌ O comando *!teste* não existe. Veja a lista em *!menu*.` Para testar as alterações, use o seu prefixo em `#menu`, `#menu info`, `#menu adm`, `#menu ping` e `#teste`.
+
+
+### Histórico de versões
+
+Use `#changelogs 0.10` para ver as mudanças da Akira 0.10. O comando também atende por `#changelog` e `#novidades`. A ficha fica em `#infocmd changelogs`.
+
+O histórico está em `Banco/.changelogs.json`. Se ele não aparecer no gerenciador, ative a exibição de arquivos ocultos. Ao iniciar, a Akira acrescenta as versões ausentes e mantém os registros que já existem. Se o JSON não puder ser interpretado, ela consulta o histórico interno.
 
 ## Atualização
 
@@ -117,4 +129,4 @@ Para não receber os avisos, use `#avisoupdate off` (ou `0`). Para ver a sua cha
 
 ## Arquivos preservados
 
-O script de instalação e atualização **nunca** sobrescreve `Banco/bot.db`, `Banco/sessao.db`, `Banco/textos_gold.json`, `Banco/textos_ativacoes.json`, `Banco/Banner.jpg`, `Banco/padrao.json` ou um `config.json` já existente. Os créditos e licenças de terceiros estão em `AVISOS.txt`.
+O script de instalação e atualização **nunca** sobrescreve `Banco/bot.db`, `Banco/sessao.db`, `Banco/textos_gold.json`, `Banco/textos_ativacoes.json`, `Banco/Banner.jpg`, `Banco/padrao.json`, `Banco/.changelogs.json` ou um `config.json` já existente. Os créditos e licenças de terceiros saem com `./start.sh --avisos`.

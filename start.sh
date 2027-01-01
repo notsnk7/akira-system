@@ -39,7 +39,7 @@ akira_load_client_env "$ENV_FILE"
 # Modos auxiliares diretos (sem loop de reinício)
 if (( $# > 0 )); then
   case "$1" in
-    --versao|--checar|--verificar)
+    --versao|--checar|--verificar|--avisos)
       exec "$BIN_FILE" "$@"
       ;;
   esac
